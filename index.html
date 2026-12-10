@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mehedi Hasan | Nano/Micro Fabrication and Semiconductor Process Engineer</title>
+<meta name="description" content="Mehedi Hasan, Halifax, NS. Thin-film device fabrication, semiconductor process engineering and industrial quality. Research, projects, publications and contact.">
+<meta name="author" content="Mehedi Hasan">
+<link rel="canonical" href="https://mehedihasan.ca/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Mehedi Hasan">
+<meta property="og:title" content="Mehedi Hasan | Nano/Micro Fabrication and Semiconductor Process Engineer">
+<meta property="og:description" content="Thin-film devices, semiconductor process engineering and production-grade quality.">
+<meta property="og:url" content="https://mehedihasan.ca/">
+<meta property="og:image" content="https://mehedihasan.ca/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mehedi Hasan: thin-film devices, production-grade quality">
+<meta property="og:locale" content="en_CA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mehedi Hasan | Nano/Micro Fabrication and Semiconductor Process Engineer">
+<meta name="twitter:description" content="Thin-film devices, semiconductor process engineering and production-grade quality.">
+<meta name="twitter:image" content="https://mehedihasan.ca/assets/og-image.png">
+<meta name="theme-color" content="#0b1628">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Mehedi Hasan","url":"https://mehedihasan.ca/"},{"@type":"Person","name":"Mehedi Hasan","jobTitle":"Nano/Micro Fabrication and Semiconductor Process Engineer","url":"https://mehedihasan.ca/","address":{"@type":"PostalAddress","addressLocality":"Halifax","addressRegion":"NS","addressCountry":"CA"},"alumniOf":["Dalhousie University","Ajou University"],"sameAs":["https://www.linkedin.com/in/mehedi1989","https://scholar.google.com/citations?user=4tNTBKoAAAAJ"]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<!-- Umami analytics. Replace UMAMI_WEBSITE_ID with the Website ID from cloud.umami.is > Settings > Websites > mehedihasan.ca (see LAUNCH-GUIDE.md). -->
+<script defer src="https://cloud.umami.is/script.js" data-website-id="UMAMI_WEBSITE_ID" data-domains="mehedihasan.ca,www.mehedihasan.ca"></script>
+<style>
+/* VOICE: calm, precise engineer; industry-ready, research depth.
+   IDEA: a process traveler: each section is a step a wafer passes through, from materials to devices to quality.
+   PICTURE: the materials-to-device progression from his LinkedIn banner, drawn large in the hero.
+   COLOUR and TYPE: deep fab navy, wafer gold accent, teal support; IBM Plex Sans, Plex Mono only for figures.
+   LAYOUT: full-bleed navy hero, then light content bands, sticky section links on wide screens. */
+:root{color-scheme:light dark;
+ --bg:light-dark(#f5f7fa,#0b1220);--panel:light-dark(#ffffff,#121c2e);--ink:light-dark(#122033,#e6ecf4);
+ --muted:light-dark(#566579,#9aa9bd);--line:light-dark(#dbe2ea,#24324a);--navy:#0b1628;--navy2:#13233d;
+ --gold:#e3a72f;--gold-ink:light-dark(#9a6a08,#f0c25e);--teal:light-dark(#127a78,#4cc9c0);--violet:#7a5cf0}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--teal)}
+.band{padding:clamp(40px,6vw,80px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h2{font-size:clamp(26px,3.6vw,36px);line-height:1.1;margin:0 0 8px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 28px;max-width:66ch}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:10px;font-weight:600;text-decoration:none;border:1.5px solid transparent}
+.btn.primary{background:var(--gold);color:#1a1405}
+.btn.ghost{border-color:rgba(255,255,255,.35);color:#fff}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--navy) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08)}
+.top .wrap{display:flex;align-items:center;gap:20px;min-height:60px;padding:0 max(5vw,16px);max-width:none}
+.brand{flex:none;color:#fff;text-decoration:none;font-weight:700;font-size:18px;white-space:nowrap}
+.brand span{color:var(--gold)}
+.nav{display:flex;align-items:center;gap:2px;margin-left:auto}
+.nav .ddb,.nav>a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 12px;border-radius:8px;border:0;background:none;color:#c9d4e3;font:500 15.5px "IBM Plex Sans",sans-serif;text-decoration:none;cursor:pointer}
+.nav .ddb:hover,.nav .ddb[aria-expanded=true]{color:#fff;background:rgba(255,255,255,.07)}
+.nav .ddb:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.car{transition:transform .15s}.ddb[aria-expanded=true] .car{transform:rotate(180deg)}
+.nav>a.ncta{background:var(--gold);color:#1a1405;font-weight:600;margin-left:8px}
+.dd{position:relative}
+.menu{display:none;position:absolute;top:calc(100% + 6px);left:0;min-width:230px;padding:6px;border-radius:12px;background:var(--navy2);border:1px solid rgba(255,255,255,.12);box-shadow:0 14px 34px rgba(0,0,0,.4)}
+.dd.open .menu{display:block}
+.menu a{display:flex;align-items:center;gap:8px;min-height:42px;padding:0 12px;border-radius:8px;color:#d6dfeb;text-decoration:none;font-size:15px;white-space:nowrap}
+.menu a:hover,.menu a:focus-visible{background:rgba(255,255,255,.08);color:#fff}
+.menu a.nlock{color:var(--gold)}
+@media(max-width:760px){.top .wrap{flex-wrap:wrap;gap:0;padding:6px max(5vw,16px) 4px}.nav{margin-left:0;width:100%;justify-content:space-between}.nav .ddb,.nav>a{padding:0 8px;font-size:15px}.nav>a.ncta{margin-left:0}
+ .dd{position:static}.menu{left:max(5vw,16px);right:max(5vw,16px);min-width:0}.menu a{white-space:normal}}
+@media(max-width:400px){.nav .ddb,.nav>a{padding:0 6px;font-size:14px}.car{display:none}}
+</style>
+<header class="top"><div class="wrap">
+ <a class="brand" href="#top">Mehedi <span>Hasan</span></a>
+ <nav class="nav" aria-label="Sections">
+  <div class="dd"><button type="button" class="ddb" aria-expanded="false" aria-controls="m1">About<svg class="car" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><div class="menu" id="m1"><a href="#about">About me</a><a href="#news">News</a><a href="#gallery">Beyond the lab</a></div></div><div class="dd"><button type="button" class="ddb" aria-expanded="false" aria-controls="m3">Work<svg class="car" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><div class="menu" id="m3"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#software">Software</a><a href="#experience">Experience</a></div></div><div class="dd"><button type="button" class="ddb" aria-expanded="false" aria-controls="m4">Education<svg class="car" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><div class="menu" id="m4"><a href="#education">Education</a><a href="#teaching">Teaching and mentoring</a><a href="cv.html">Full CV</a></div></div><div class="dd"><button type="button" class="ddb" aria-expanded="false" aria-controls="m2">Research<svg class="car" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><div class="menu" id="m2"><a href="#publications">Publications</a><a href="#research">Research</a><a href="#innovation">Innovation and collaboration</a><a href="#proposal" class="nlock"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Research proposal</a></div></div><a class="ncta" href="#contact" data-contact>Contact</a>
+ </nav>
+</div></header>
+
+<style>
+.hero{background:radial-gradient(120% 90% at 85% 10%,#1d3557 0%,var(--navy) 55%);color:#fff;padding:clamp(20px,3vw,36px) max(5vw,16px) clamp(40px,6vw,70px)}
+.hero .wrap{display:grid;gap:clamp(22px,3vw,34px)}
+.cover{display:block;width:100%;height:auto;border-radius:16px;border:1px solid rgba(255,255,255,.1);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.role{color:#e6ecf4;font-size:clamp(17px,2vw,21px);font-weight:500;margin:-6px 0 14px}
+.kicker{color:var(--gold);font-weight:600;font-size:15px;margin:0 0 14px}
+.hero h1{font-size:clamp(36px,6vw,58px);line-height:1.03;margin:0 0 18px;text-wrap:balance;letter-spacing:-.01em}
+.hero p.sub{font-size:clamp(17px,2vw,20px);color:#c9d4e3;margin:0 0 26px;max-width:60ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:flex;flex-wrap:wrap;gap:22px;margin-top:30px;color:#c9d4e3;font-size:14px}
+.facts b{display:block;color:#fff;font-size:24px;font-family:"IBM Plex Mono",monospace;line-height:1.1}
+
+</style>
+<section class="hero" id="top">
+ <div class="wrap">
+  <img class="cover" src="assets/linkedin-banner.jpg" width="1600" height="398" alt="From nanoparticles and nanowires to thin films, hybrid perovskites and micro devices, with a probe station testing a chip on a wafer: thin-film devices, production-grade quality">
+  <div>
+   <p class="kicker">Halifax, Nova Scotia</p>
+   <h1>Mehedi Hasan</h1>
+   <p class="role">Nano/Micro Fabrication · Semiconductor Process · Quality</p>
+   <p class="sub">I build and test thin-film semiconductor devices, combining university lab research with industry R&amp;D and quality work.</p>
+   <div class="cta">
+    <a class="btn primary" href="#projects">See my work</a>
+    <a class="btn ghost" href="cv.html">View CV</a>
+    <a class="btn ghost" href="#contact">Contact me</a>
+   </div>
+   <div class="facts" aria-label="Key facts">
+    <div><b>~5 yrs</b>device fabrication research</div>
+    <div><b>8+ yrs</b>industry R&amp;D and QC</div>
+    <div><b>9</b>peer-reviewed publications</div>
+    <div><b>179</b>citations · h-index 5</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:start}
+.photo{width:100%;aspect-ratio:1;border-radius:20px;background:linear-gradient(150deg,var(--navy2),var(--navy));display:grid;place-items:center;color:var(--gold);font:700 64px/1 "IBM Plex Sans",sans-serif;overflow:hidden;border:1px solid var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.about p{max-width:68ch;margin:0 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chips span{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 12px;font-size:14px}
+@media(max-width:700px){.about .wrap{grid-template-columns:1fr}.photo{max-width:200px}}
+</style>
+<section class="band about" id="about">
+ <div class="wrap">
+  <div class="photo"><img src="assets/me.jpg" width="450" height="450" alt="Mehedi Hasan at Peggy's Cove lighthouse, Nova Scotia"></div>
+  <div>
+   <h2>About me</h2>
+   <p>I am an electrical and materials engineer working where thin-film research meets semiconductor manufacturing. Over nearly five years of research at Dalhousie University and Ajou University, I have run the full process for perovskite thin-film transistors, photodetectors and solar cells: substrate cleaning, PVD (E-beam, thermal, sputtering), photolithography and wet etching, parylene CVD, and electrical and optical testing.</p>
+   <p>For eight years at GIT Coatings, a specialized marine coatings manufacturer in Dartmouth that I joined at its start, I worked across R&amp;D and quality control: developing and testing functional coatings with the team to ASTM and ISO test standards, running the test lab, writing SOPs and building the QC department through ISO 9001 audits. That taught me to think about yield, process control and documentation, not only results.</p>
+   <p>Today I am a Visiting Research Associate in the Advanced Energy Materials and Devices Lab at Dalhousie, working on thin-film photonic and optoelectronic devices, and I am looking for process, device and quality engineering roles in the semiconductor industry, including photonics, where I can contribute and grow professionally.</p>
+   <div class="chips"><span>M.A.Sc. Electrical Engineering</span><span>M.Sc. Energy Studies</span><span>B.Sc. Electrical &amp; Electronic Engineering</span><span>EIT, Engineers Nova Scotia</span><span>Six Sigma Green Belt</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="projects">
+ <div class="wrap">
+  <h2>Projects</h2>
+  <p class="lead">Things I build in my own time to learn new tools and to give something useful back to students and engineers.</p>
+  <div class="pgrid">
+   <article class="pcard">
+    <a class="pic zoomable" href="assets/tft-wafer.jpg" aria-label="Enlarge the TFT test wafer layout figure"><img src="assets/tft-wafer.jpg" alt="TFT test wafer figure: wafer map with both masks overlaid, gate photomask, source/drain shadow mask, die 32 detail with four TFTs, and key numbers: 100 mm wafer, 46 dies, 184 TFTs, 50/100/200 µm channels, 2 masks" loading="lazy" style="object-position:50% 38%;background:#fff"><span class="zhint">Click to enlarge</span></a>
+    <div class="body">
+     <span class="status s-dev">In progress</span>
+     <h3>TFT Test Wafer: hybrid perovskite thin-film transistor</h3>
+     <p>Self-directed design, simulation and optimization project on a 100 mm wafer. <b>Done:</b> two-mask layout (gate photomask, source/drain shadow mask) with 46 dies of 19 × 5 mm (184 TFTs at L = 50, 100 and 200 µm), alignment marks and four process-control test sites, exported to GDSII and DRC clean; then a 50 µm stainless-steel shadow mask and wafer-holder assembly modelled in Onshape (Dec 2026). <b>Next:</b> mask and package simulation (SimScale), packaging (KiCad), optical modelling of hybrid stacks (Python), TCAD comparing perovskite with industry and III-V channel materials (nanoHUB, DEVSIM), DOE, yield and reliability.</p>
+     <div class="tags"><span>AutoCAD</span><span>KLayout (GDSII)</span><span>Onshape</span><span>SimScale</span><span>KiCad</span><span>TCAD</span><span>Python</span></div>
+    </div>
+   </article>
+   <article class="pcard">
+    <a class="pic" href="thin-film-lab-mentor/" aria-label="Open Thin-Film Lab Mentor"><img src="assets/lab-mentor-banner.svg" alt="Cleanroom engineer with a wafer, a microscope and a heated wafer with fabrication steps" loading="lazy"></a>
+    <div class="body">
+     <span class="status s-live">Live</span>
+     <h3>Thin-Film Lab Mentor</h3>
+     <p class="tagline">A toolkit for thin-film and semiconductor fabrication processes: calculators, J–V analysis, a research library and an AI mentor. Works on your phone, even offline. <span class="ongoogle">Now on Google</span></p>
+     <p><b>Problem:</b> students waste weeks troubleshooting thin-film recipes alone. <b>Built:</b> a free AI mentor and installable offline app with solar cell, photodetector and photoconductor calculators, J–V analysis, defect root-cause tables and a 91-entry research library. <b>Result:</b> used by students and researchers, with reviewer feedback built in.</p>
+     <div class="tags"><span>AI assistant</span><span>Offline web app</span><span>Device physics</span><span>Analytics</span></div>
+     <div class="act"><a href="thin-film-lab-mentor/">Open the app →</a></div>
+    </div>
+   </article>
+   <article class="pcard">
+    <div class="pic" role="img" aria-label="Map pin over a grocery basket">
+     <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice"><rect width="320" height="180" fill="#13233d"/><path d="M96 92 h128 l-14 56 h-100z" fill="#e3a72f"/><path d="M112 92 l20 -30 M208 92 l-20 -30" stroke="#e3a72f" stroke-width="6" stroke-linecap="round"/><circle cx="140" cy="84" r="12" fill="#4cc9c0"/><circle cx="168" cy="80" r="14" fill="#7a5cf0"/><circle cx="194" cy="86" r="10" fill="#ff7a3a"/><path d="M244 40 c-16 0 -26 12 -26 26 c0 20 26 44 26 44 s26 -24 26 -44 c0 -14 -10 -26 -26 -26z" fill="#ff5a5a"/><circle cx="244" cy="66" r="9" fill="#13233d"/></svg>
+    </div>
+    <div class="body">
+     <span class="status s-plan">Planned</span>
+     <h3>Halifax grocery finder</h3>
+     <p>A community platform to help people in Halifax find South Asian and Arabic grocery products, prices and the stores that carry them.</p>
+     <div class="tags"><span>Community</span><span>Local search</span></div>
+    </div>
+   </article>
+  </div>
+  <!-- Reserved ad space for project pages. Stays hidden until ads are approved (see DEPLOY.md). -->
+  <div class="ad-slot" aria-hidden="true"></div>
+ </div>
+</section>
+
+<section class="band" id="skills">
+ <div class="wrap">
+  <h2>Skills</h2>
+  <p class="lead">Hands-on, from the cleanroom bench to the quality system.</p>
+  <div class="sgrid">
+   <div class="sbox"><h3>Semiconductor process</h3><ul><li>Spin coating, meniscus-guided blade coating</li><li>Soft lithography, photolithography and wet etching</li><li>PVD: thermal and E-beam evaporation, sputtering</li><li>CVD parylene encapsulation</li><li>Glove box and controlled-atmosphere processing</li><li>Substrate cleaning (ITO glass, silicon), layer thickness control</li><li>Basic knowledge: PECVD, ALD, MOCVD, epitaxy</li></ul></div>
+   <div class="sbox"><h3>Metrology and electrical test</h3><ul><li>SEM, AFM, 3D confocal microscopy</li><li>XRD, FTIR, UV-Vis-NIR, PL and TRPL</li><li>Profilometry and thickness monitoring</li><li>I–V, responsivity, dark current, EQE/IQE</li><li>Probe station, SMUs, semiconductor parameter analyzer</li><li>Four-point probe, oscilloscope, multimeter</li><li>Optical spectrum analyzer, optical power meter</li></ul></div>
+   <div class="sbox"><h3>Quality and process</h3><ul><li>SPC, Cp/Cpk, DOE</li><li>Root-cause analysis (5 Whys), PDCA, basic FMEA, NCR and corrective action</li><li>Control charts, test plans and acceptance criteria</li><li>ISO 9001 audit support, SOPs, COAs, document control</li><li>Salt spray, humidity, UV weathering, ASTM hardness</li><li>Pull-off adhesion, impact, flexibility, abrasion; corrosion rating (visual and gravimetric)</li><li>Raw-material testing: viscosity, solids, density, amine and epoxy titration</li><li>Tool setup, qualification, calibration and PM; vendor coordination</li><li>5S, Lean value stream mapping</li><li>Six Sigma Green Belt</li><li>Full cleanroom gowning and safety protocols</li></ul></div>
+     </div>
+ </div>
+</section>
+
+<section class="band alt software" id="software">
+ <div class="wrap">
+  <h2>Software skills</h2>
+  <p class="lead">The tools I use to design devices, run instruments, analyze data and keep quality records.</p>
+  <div class="swgrid">
+   <div class="swbox"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Data analysis and statistics</h3><p class="c">Device data, process trends, SPC and DOE.</p><ul class="chips"><li>Origin Pro</li><li>Minitab</li><li>Excel and VBA</li><li>Power BI</li><li>MATLAB</li></ul></div>
+   <div class="swbox"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M7 12l3-4 3 3 4-5M8 20h8"/></svg>Instruments and measurement</h3><p class="c">Test data capture and performance checks.</p><ul class="chips"><li>LabVIEW</li><li>Semiconductor parameter analyzer software</li></ul></div>
+   <div class="swbox"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 21l6-6M14 4l6 6-9 9H5v-6z"/></svg>Design and CAD</h3><p class="c">Mask layout and 3D models for my TFT test wafer project.</p><ul class="chips"><li>AutoCAD</li><li>KLayout</li><li>Onshape</li><li>Blender</li></ul></div>
+   <div class="swbox"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M19 5l-3 3M8 16l-3 3"/></svg>Simulation and modelling</h3><p class="c">Energy systems and control from my research.</p><ul class="chips"><li>MATLAB Simulink</li><li>HOMER</li></ul></div>
+   <div class="swbox"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>Programming</h3><p class="c">Data scripts, automation and small tools.</p><ul class="chips"><li>Python</li><li>VBA</li></ul></div>
+   <div class="swbox"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 4h16v16H4zM4 9h16M9 9v11"/></svg>Quality and office systems</h3><p class="c">Documents, records and production data.</p><ul class="chips"><li>ERP systems</li><li>Microsoft 365</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="band experience" id="experience">
+ <div class="wrap">
+  <h2>Experience</h2>
+  <p class="lead">Research labs and industry, from first prototypes to released product.</p>
+  <ol class="tl">
+   <li>
+    <div class="when">Oct 2026 – present</div>
+    <div>
+     <h3>Visiting Research Associate</h3>
+     <p class="org">Advanced Energy Materials and Devices Lab, Dalhousie University, Halifax</p>
+     <ul>
+      <li>Thin-film device fabrication and testing; helping commission new equipment and tools.</li>
+     </ul>
+    </div>
+   </li>
+   <li>
+    <div class="when">Aug 2018 – Sep 2026</div>
+    <div>
+     <h3>R&amp;D and Quality Control</h3>
+     <p class="org">GIT Coatings, Dartmouth NS · Specialized marine coatings manufacturer · joined the start-up at its beginning</p>
+     <p class="roles">Senior Quality Control Specialist (Nov 2023 – Sep 2026) · Senior Research Associate (Jun – Nov 2023) · Research Engineer (Mar 2022 – Jun 2023) · Junior R&amp;D Engineer and Research Associate, graphene for marine coatings (Jan 2019 – Mar 2022) · Lab Technician, part-time (Aug – Dec 2018)</p>
+     <ul>
+      <li>Took part, as a team member, in full product life cycle activities, from R&amp;D and development through scale-up to production and quality control.</li>
+      <li>Led the R&amp;D and QC test lab; managed all quality testing before a QC department existed, then helped build it: SOPs, work instructions, COAs, inspection procedures and ERP integration.</li>
+      <li>Supported two ISO 9001 audits; ran non-conformance and corrective-action tracking, root-cause analysis and SPC on QC data.</li>
+      <li>Took part in scale-up from 1 to 100 gallons; evaluated, qualified and installed new equipment for volume production, and kept calibration and preventive maintenance on schedule.</li>
+      <li>Moved manual Excel logs into an ERP system and helped cut product release time by 43% (14 to 8 days) without changing quality gates; trained about 10 colleagues.</li>
+      <li>Ran a year of environmental durability testing (salt spray, humidity and QUV weathering) and corrosion tests on coated steel and copper (salt spray, immersion, cyclic exposure), rated visually and gravimetrically; took part in biweekly field inspections over 6 to 12 months of outdoor marine exposure, checking corrosion and biofouling.</li>
+      <li>Ran incoming raw-material, in-process and finished-product QC to ASTM and ISO methods: titration, pull-off adhesion, impact, flexibility, abrasion, hardness and roughness, with FTIR and SEM characterization.</li>
+      <li>Maintained tool and equipment calibration; managed R&amp;D raw-material supply and supplier feedback.</li>
+      <li>Supported new-product (NPI) requirements, working with internal teams, suppliers, customers and the site applications team on quality and specifications.</li>
+     </ul>
+    </div>
+   </li>
+   <li>
+    <div class="when">Jan 2017 – Jul 2019</div>
+    <div>
+     <h3>Graduate Researcher, M.A.Sc.</h3>
+     <p class="org">Advanced Energy Materials and Devices Lab, Dalhousie University, Halifax</p>
+     <ul>
+      <li>First graduate student in a new thin-film lab; helped install the glove box, fabrication station and electrical test setup.</li>
+      <li>Developed meniscus-guided blade coating with a custom coater built with the university machine shop; perovskite photodetectors and photoconductors on patterned ITO.</li>
+      <li>Fabricated about 20 sample sets per week; ran one-month photodetector reliability tests (blade-coated vs spin-coated, glove box and air).</li>
+      <li>Built and troubleshot electrical and optical test setups (LED light source, voltage bias, MATLAB analysis).</li>
+      <li>Teaching Assistant, Electric Circuits; trained about 8 students in the lab.</li>
+     </ul>
+    </div>
+   </li>
+   <li>
+    <div class="when">Sep – Dec 2016</div>
+    <div>
+     <h3>Graduate Research Assistant</h3>
+     <p class="org">Saint Mary's University, Halifax</p>
+     <ul><li>Control of renewable energy systems in MATLAB Simulink.</li></ul>
+    </div>
+   </li>
+   <li>
+    <div class="when">Sep 2013 – Aug 2015</div>
+    <div>
+     <h3>Graduate Research Assistant, M.Sc.</h3>
+     <p class="org">Energy Devices and Materials Lab, Ajou University, Suwon, South Korea</p>
+     <ul>
+      <li>Printed and soft-lithography perovskite solar cells; E-beam evaporation of electrodes.</li>
+      <li>Silicon wafer microfabrication: cleaning, resist coating, exposure, development and wet etching; made nanometre-diameter channels for nanoprinting.</li>
+      <li>Hands-on photolithography and etching training at the Korea Advanced Nano Fab Center; trained 4 students.</li>
+     </ul>
+    </div>
+   </li>
+  </ol>
+ </div>
+</section>
+
+<section class="band alt" id="education">
+ <div class="wrap">
+  <h2>Education and credentials</h2>
+  <div class="edu">
+   <div class="ebox"><h3>Degrees</h3><ul>
+    <li><span><b>M.A.Sc. Electrical Engineering</b><br>Dalhousie University, Halifax · GPA 4.05/4.3</span><span>2019</span></li>
+    <li><span><b>M.Sc. Energy Studies</b><br>Ajou University, South Korea · CGPA 3.76/4.5</span><span>2015</span></li>
+    <li><span><b>B.Sc. Electrical and Electronic Engineering</b><br>International Islamic University Chittagong, Bangladesh · CGPA 3.497/4 · Major: Power Systems · Thesis: Analysis of Renewable Hybrid Energy in Coastal Areas of Bangladesh (HOMER)</span><span>2012</span></li>
+    <li><span>B.Sc. (IIUC) and M.Sc. (Ajou) verified by World Education Services (WES) for EIT registration</span><span>2020</span></li>
+   </ul></div>
+   <div class="ebox"><h3>Certifications and training</h3><ul>
+    <li><span>Engineer-in-Training (EIT), Engineers Nova Scotia</span><span>2022</span></li>
+    <li><span>Semiconductor Fabrication 101 (Purdue University with Intel and UT Austin), completed 13 Oct 2026: cleanroom safety, oxidation, lithography, etching, thin-film deposition, CMP and packaging, with hands-on practice in the vFabLab virtual cleanroom<a class="certthumb zoomable" href="assets/semfab101-certificate.jpg" aria-label="View the Semiconductor Fabrication 101 certificate"><img src="assets/semfab101-certificate.jpg" alt="Semiconductor Fabrication 101 certificate of completion from Purdue University, UT Austin and Intel" loading="lazy"></a></span><span>2026</span></li>
+    <li><span>Project Management certification, EMC Canada</span><span>2025</span></li>
+    <li><span>Six Sigma Green Belt Specialization, Kennesaw State University: passed each DMAIC course (Define and Measure, Analyze, Improve and Control)</span><span>2024</span></li>
+    <li><span>Data Analytics, Digital Nova Scotia / St. Francis Xavier University</span><span>2024</span></li>
+    <li><span>Experimental Design Basics, Coursera</span><span>2021</span></li>
+    <li><span>WHMIS, OnlineWHMIS.ca</span><span>2019</span></li>
+    <li><span>3MT Thesis Presentation Prize, Dalhousie University</span><span></span></li>
+    <li><span>Lean value stream mapping (external training)</span><span></span></li>
+    <li><span>Photolithography and etching training, Korea Advanced Nano Fab Center</span><span>2014</span></li>
+   </ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="band publications" id="publications">
+ <div class="wrap">
+  <h2>Publications</h2>
+  <p class="lead">Nine peer-reviewed publications on perovskite devices, coatings and renewable energy systems, plus my two master's theses. Open-access papers can be downloaded directly; for the others, use the publisher link or ask me for a copy.</p>
+  <h3 class="pgroup">Journal articles <small>4</small></h3>
+  <ol class="pubs">
+   <li><span class="yr">2020</span><div><div class="t">Stable Efficient Methylammonium Lead Iodide Thin Film Photodetectors with Highly Oriented Millimeter-Sized Crystal Grains</div><div class="a"><b>M. M. Hasan</b>, C. Clegg, M. Manning, E. El Ghanam, Z. Su, S. Harding, B. Bennett, I. G. Hill, G. I. Koleilat</div><div class="m"><i>ACS Photonics</i> 7(1), 57–67 · doi:10.1021/acsphotonics.9b01455</div><div class="acts"><a class="pl read" href="https://doi.org/10.1021/acsphotonics.9b01455" target="_blank" rel="noopener">Read online</a><button type="button" class="pl cite" data-cite="M. M. Hasan et al., Stable Efficient Methylammonium Lead Iodide Thin Film Photodetectors with Highly Oriented Millimeter-Sized Crystal Grains, ACS Photonics 7(1), 57-67 (2020). doi:10.1021/acsphotonics.9b01455">Copy citation</button></div></div></li>
+   <li><span class="yr">2016</span><div><div class="t">Investigation into the Advantages of Pure Perovskite Film without PbI₂ for High Performance Solar Cell</div><div class="a">U. Thakur, U. Kwon, <b>M. M. Hasan</b>, W. Yin, D. Kim, N. Y. Ha, S. Lee, T. K. Ahn, H. J. Park</div><div class="m"><i>Scientific Reports</i> 6, 35994 · Open access · doi:10.1038/srep35994</div><div class="acts"><a class="pl read" href="https://doi.org/10.1038/srep35994" target="_blank" rel="noopener">Read online</a><a class="pl pdf" href="https://www.nature.com/articles/srep35994.pdf" target="_blank" rel="noopener">Download PDF</a><button type="button" class="pl cite" data-cite="U. Thakur, U. Kwon, M. M. Hasan et al., Investigation into the Advantages of Pure Perovskite Film without PbI2 for High Performance Solar Cell, Scientific Reports 6, 35994 (2016). doi:10.1038/srep35994">Copy citation</button></div></div></li>
+   <li><span class="yr">2013</span><div><div class="t">Off-Grid Hybrid Energy System Incorporating Renewable Energy: The Case of Remote Coastal Area of Bangladesh</div><div class="a">A. Zubair, A. A. Tanvir, <b>M. M. Hasan</b></div><div class="m"><i>Journal of Modern Science and Technology</i> 1(1), 188–198</div><div class="acts"><a class="pl ask" href="#contact">Request a copy</a><button type="button" class="pl cite" data-cite="A. Zubair, A. A. Tanvir, M. M. Hasan, Off-Grid Hybrid Energy System Incorporating Renewable Energy: The Case of Remote Coastal Area of Bangladesh, Journal of Modern Science and Technology 1(1), 188-198 (2013).">Copy citation</button></div></div></li>
+   <li><span class="yr">2012</span><div><div class="t">Optimal Planning of Standalone Solar-Wind-Diesel Hybrid Energy System for a Coastal Area of Bangladesh</div><div class="a">A. Zubair, A. A. Tanvir, <b>M. M. Hasan</b></div><div class="m"><i>International Journal of Electrical and Computer Engineering (IJECE)</i> 2(6), 731–738 · Open access · doi:10.11591/ijece.v2i6.830</div><div class="acts"><a class="pl read" href="https://ijece.iaescore.com/index.php/IJECE/article/view/5297" target="_blank" rel="noopener">Read online</a><a class="pl pdf" href="https://core.ac.uk/download/333845519.pdf" target="_blank" rel="noopener">Download PDF</a><button type="button" class="pl cite" data-cite="A. Zubair, A. A. Tanvir, M. M. Hasan, Optimal Planning of Standalone Solar-Wind-Diesel Hybrid Energy System for a Coastal Area of Bangladesh, IJECE 2(6), 731-738 (2012). doi:10.11591/ijece.v2i6.830">Copy citation</button></div></div></li>
+  </ol>
+  <h3 class="pgroup">Conference papers <small>5</small></h3>
+  <ol class="pubs">
+   <li><span class="yr">2024</span><div><div class="t">Accelerating Marine Coatings Evaluation: Assessing Barrier Performance of Marine Primers Using AC-DC-AC Electrochemical Testing</div><div class="a">K. Sabet-Bokati, M. Gaier, I. Rodionov, <b>M. M. Hasan</b>, K. Plucknett</div><div class="m"><i>Proceedings of the 63rd Conference of Metallurgists, COM 2024</i>, Springer, 417–425 · doi:10.1007/978-3-031-67398-6_72</div><div class="n">My part: sample preparation, lab testing and analysis.</div><div class="acts"><a class="pl read" href="https://doi.org/10.1007/978-3-031-67398-6_72" target="_blank" rel="noopener">Read online</a><button type="button" class="pl cite" data-cite="K. Sabet-Bokati, M. Gaier, I. Rodionov, M. M. Hasan, K. Plucknett, Accelerating Marine Coatings Evaluation: Assessing Barrier Performance of Marine Primers Using AC-DC-AC Electrochemical Testing, Proc. COM 2024, Springer, 417-425. doi:10.1007/978-3-031-67398-6_72">Copy citation</button></div></div></li>
+   <li><span class="yr">2015</span><div><div class="t">Soft Lithography Based Printed Methyl Ammonium Iodide Hybrid Organo Metal Perovskite Solar Cell without Hole Transporting Layer</div><div class="a"><b>M. M. Hasan</b>, A. Hamja, M. K. Islam</div><div class="m"><i>ICMERE 2015</i>, Chittagong, Bangladesh · Paper ICMERE2015-PI-218</div><div class="acts"><a class="pl pdf" href="https://www.cuet.ac.bd/icmere/ICMERE%202015%20Proceedings/Session-III(B)/ICMERE2015-PI-218.pdf" target="_blank" rel="noopener">Download PDF</a><button type="button" class="pl cite" data-cite="M. M. Hasan, A. Hamja, M. K. Islam, Soft Lithography Based Printed Methyl Ammonium Iodide Hybrid Organo Metal Perovskite Solar Cell without Hole Transporting Layer, Proc. ICMERE 2015, Chittagong, Bangladesh, ICMERE2015-PI-218.">Copy citation</button></div></div></li>
+   <li><span class="yr">2015</span><div><div class="t">Hybrid Renewable Energy Systems with Optimal Design of Gas Generator and Grid System Integrated with Photovoltaics for Industrial Areas of Bangladesh: A Case Study from Narayanganj Industrial Area</div><div class="a"><b>M. M. Hasan</b>, A. Hamja, M. K. Islam, A. A. Tanvir, S. M. S. Shiddique</div><div class="m"><i>ICMERE 2015</i>, Chittagong, Bangladesh · Paper ICMERE2015-PI-217</div><div class="acts"><a class="pl pdf" href="https://www.cuet.ac.bd/icmere/ICMERE%202015%20Proceedings/Session-VI(D)/ICMERE2015-PI-217.pdf" target="_blank" rel="noopener">Download PDF</a><button type="button" class="pl cite" data-cite="M. M. Hasan et al., Hybrid Renewable Energy Systems with Optimal Design of Gas Generator and Grid System Integrated with Photovoltaics for Industrial Areas of Bangladesh, Proc. ICMERE 2015, ICMERE2015-PI-217.">Copy citation</button></div></div></li>
+   <li><span class="yr">2015</span><div><div class="t">Efficient Hybrid Renewable Energy System for Industrial Sector with On-Grid Time Management</div><div class="a"><b>M. M. Hasan</b>, A. A. Tanvir, S. M. S. Siddiquee, A. Zubair</div><div class="m"><i>3rd International Conference on Green Energy and Technology (ICGET 2015)</i>, IEEE, Dhaka, 1–6 · doi:10.1109/ICGET.2015.7315111</div><div class="acts"><a class="pl read" href="https://doi.org/10.1109/ICGET.2015.7315111" target="_blank" rel="noopener">Read online</a><button type="button" class="pl cite" data-cite="M. M. Hasan, A. A. Tanvir, S. M. S. Siddiquee, A. Zubair, Efficient Hybrid Renewable Energy System for Industrial Sector with On-Grid Time Management, ICGET 2015, IEEE, 1-6. doi:10.1109/ICGET.2015.7315111">Copy citation</button></div></div></li>
+   <li><span class="yr">2012</span><div><div class="t">Renewable Energy Incorporated Hybrid Energy: Energy Solution for Coastal Areas of Bangladesh</div><div class="a">A. Zubair, A. A. Tanvir, <b>M. M. Hasan</b></div><div class="m"><i>National Conference on Physics for Technology Development</i>, Bangladesh Physical Society, Dhaka</div><div class="acts"><a class="pl ask" href="#contact">Request a copy</a><button type="button" class="pl cite" data-cite="A. Zubair, A. A. Tanvir, M. M. Hasan, Renewable Energy Incorporated Hybrid Energy: Energy Solution for Coastal Areas of Bangladesh, National Conference on Physics for Technology Development, Bangladesh Physical Society, Dhaka (2012).">Copy citation</button></div></div></li>
+  </ol>
+  <h3 class="pgroup">Theses <small>2</small></h3>
+  <ol class="pubs">
+   <li><span class="yr">2019</span><div><div class="t">Macro-Scale Lead Halide Perovskite Crystals in Stable High-Efficiency Photodetector Applications</div><div class="a"><b>M. M. Hasan</b> · Supervisor: Dr. Ghada Koleilat</div><div class="m">M.A.Sc. thesis, Electrical and Computer Engineering, Dalhousie University · DalSpace</div><div class="acts"><a class="pl read" href="https://dalspace.library.dal.ca/handle/10222/75037" target="_blank" rel="noopener">Read online</a><button type="button" class="pl cite" data-cite="M. M. Hasan, Macro-Scale Lead Halide Perovskite Crystals in Stable High-Efficiency Photodetector Applications, M.A.Sc. thesis, Dalhousie University (2018). hdl:10222/75037">Copy citation</button></div></div></li>
+   <li><span class="yr">2015</span><div><div class="t">High Performance Organometal Halide Perovskite Solar Cell Prepared by Controlling Solvent Evaporation</div><div class="a"><b>M. M. Hasan</b> · Academic supervisor: Prof. Hyung-Taek Kim · Research supervisor: Prof. Hui Joon Park</div><div class="m">M.Sc. thesis, Department of Energy Systems, Ajou University, South Korea · Ajou University repository</div><div class="acts"><a class="pl read" href="https://aurora.ajou.ac.kr/handle/2018.oak/12749" target="_blank" rel="noopener">View in Ajou library</a><a class="pl" href="https://dcoll.ajou.ac.kr/dcollection/srch/srchDetail/000000020283" target="_blank" rel="noopener">Full text (dCollection)</a><button type="button" class="pl cite" data-cite="M. M. Hasan, High Performance Organometal Halide Perovskite Solar Cell Prepared by Controlling Solvent Evaporation, M.Sc. thesis, Ajou University (2015).">Copy citation</button></div></div></li>
+  </ol>
+  <h3 class="pgroup">Poster <small>1</small></h3>
+  <ol class="pubs">
+   <li><span class="yr">2015</span><div><div class="t">Printing-Based Process for High Performance Perovskite Solar Cell</div><div class="a">U. K. Thakur, <b>M. Hasan</b>, U. Kwon, C. D. Nguyen, S. Lee, H. J. Park</div><div class="m"><i>45th IUPAC World Chemistry Congress</i>, Korea, August 2015</div></div></li>
+  </ol>
+  <p class="more">179 citations and an h-index of 5 on Google Scholar (October 2026). <a href="https://scholar.google.com/citations?user=4tNTBKoAAAAJ" target="_blank" rel="noopener">See citations on Google Scholar →</a></p>
+  <p class="more" id="live-note">Per-paper citation counts update live from OpenAlex each time this page loads, so they can differ a little from Google Scholar. The totals above come from Google Scholar and are refreshed monthly.</p>
+ </div>
+</section>
+
+<section class="band alt research" id="research">
+ <div class="wrap">
+  <h2>Research</h2>
+  <p class="lead">Thin-film semiconductor devices (TFTs, photodetectors, solar cells) and making them reliable and repeatable.</p>
+  <div class="rprof">
+   <div class="rbox"><h3>Research interests</h3><div class="chips"><span>Silicon photonic devices</span><span>Photodetectors</span><span>Thin-film transistors</span><span>GaN and III-nitride devices on silicon</span><span>Sensors on silicon</span><span>MEMS design and fabrication</span><span>Heterogeneous integration and advanced packaging</span><span>Device fabrication and reliability</span></div></div>
+   <div class="rbox"><h3>Current work</h3><ul><li>Thin-film photonic and optoelectronic devices at Dalhousie, with sputtered contacts and parylene encapsulation.</li><li>Developing an electrospinning method for 1D semiconducting nanostructures.</li><li>Learning NanoJet printing on a second lab project.</li><li>Designing a hybrid perovskite TFT test wafer (see Projects).</li></ul></div>
+  </div>
+  <h3 class="rhl">Highlights</h3>
+  <div class="rgrid">
+   <article class="rcard">
+    <div class="fig">148.7 A/W</div>
+    <h3>Blade-coated photodetectors with millimetre-sized grains</h3>
+    <p>Developed meniscus-guided blade coating in ambient air to grow highly oriented, millimetre-scale MAPbI₃ grains. Devices kept over 80% of their performance after more than 300 hours in air with no additives, and outperformed spin-coated films by over an order of magnitude at higher light intensity.</p>
+    <p class="src">ACS Photonics 7, 57–67 (2020) · Dalhousie University</p>
+   </article>
+   <article class="rcard">
+    <div class="fig">15.0%</div>
+    <h3>Printed pure-perovskite solar cells</h3>
+    <p>My M.Sc. research: a printing-based two-step process that converts PbI₂ fully into perovskite, isolating the effect of leftover PbI₂. Pure films gave better absorption, longer carrier lifetime and higher efficiency, reaching 15.0% (15.6% for mixed-cation films).</p>
+    <p class="src">Scientific Reports 6, 35994 (2016) · Ajou University</p>
+   </article>
+   <article class="rcard">
+    <div class="fig">7.91%</div>
+    <h3>Soft-lithography printed solar cells</h3>
+    <p>Used PDMS stamps from silicon masters to print the perovskite layer of cells built without a hole-transport layer; the conversion temperature set crystal size and coverage, and the best cells reached 7.91% efficiency.</p>
+    <p class="src">ICMERE 2015, first author · Ajou University</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="band news" id="news">
+ <div class="wrap">
+  <h2>News and updates</h2>
+  <p class="lead">What I am working on, newest first.</p>
+  <ul class="nlist" id="nlist">
+   <li class="nitem"><time datetime="2026-12">Dec 2026</time><div><span class="ntag">Project</span><h3>TFT test wafer: shadow mask and wafer holder modelled</h3><p>Phase 2 of my TFT project: a 50 µm stainless-steel shadow mask built from the Mask 2 layout, plus an aluminium base plate, clamp frame and wafer assembled in Onshape.</p></div></li>
+   <li class="nitem"><time datetime="2026-12">Dec 2026</time><div><span class="ntag">Project</span><h3>Thin-Film Lab Mentor gets a new look</h3><p>New heated-wafer logo showing lithography, deposition and coating steps, a cleanroom banner, and the subtitle "Semiconductor Thin Film Process Engineering Workspace".</p></div></li>
+   <li class="nitem"><time datetime="2026-11">Nov 2026</time><div><span class="ntag">Project</span><h3>TFT test wafer: mask set finished</h3><p>Phase 1 of my hybrid perovskite TFT project is done: a 46-die, 184-transistor mask set with process-control test sites, exported to GDSII in KLayout and DRC clean.</p></div></li>
+   <li class="nitem"><time datetime="2026-11">Nov 2026</time><div><span class="ntag">Project</span><h3>Lab Mentor: offline app, indexed on Google</h3><p>The installable offline edition went live and is now in Google search. Thanks to reviewer feedback, the detectivity formulas now separate spectral-density and RMS noise.</p></div></li>
+   <li class="nitem"><time datetime="2026-10">Oct 2026</time><div><span class="ntag">Research</span><h3>Back in the lab as a Visiting Research Associate</h3><p>Joined the Advanced Energy Materials and Devices Lab at Dalhousie, working on thin-film photonic and optoelectronic devices.</p></div></li>
+   <li class="nitem old"><time datetime="2026-10">Oct 2026</time><div><span class="ntag">Learning</span><h3>Semiconductor Fabrication 101 completed</h3><p>Online course by Purdue University with Intel and UT Austin, including virtual fab lab modules in lithography, etch, CMP, PECVD, ALD and sputtering.</p></div></li>
+   <li class="nitem old"><time datetime="2026-10">Oct 2026</time><div><span class="ntag">Project</span><h3>Launched Thin-Film Lab Mentor</h3><p>A free AI mentor for thin-film and semiconductor process questions, built on my research, papers and lab experience.</p></div></li>
+  </ul>
+  <button type="button" class="nmore" id="nmore" aria-expanded="false" aria-controls="nlist">Show all updates</button>
+ </div>
+</section>
+
+<section class="band alt" id="teaching">
+ <div class="wrap">
+  <h2>Teaching and mentoring</h2>
+  <p class="lead">Most of what I know I learned from someone at the bench, so I try to pass it on.</p>
+  <div class="tgrid">
+   <div class="tbox"><div class="fig">TA</div><h3>Electric Circuits</h3><p>Teaching Assistant at Dalhousie University during my M.A.Sc.</p></div>
+   <div class="tbox"><div class="fig">~22</div><h3>People trained hands-on</h3><p>About 8 students at Dalhousie, 4 at Ajou and about 10 industry colleagues, in fabrication, characterization, testing and lab safety.</p></div>
+   <div class="tbox"><div class="fig">Free</div><h3>Thin-Film Lab Mentor</h3><p>An AI mentor and offline toolkit so students can troubleshoot thin-film recipes without waiting for help.</p></div>
+  </div>
+  <div class="cvbar"><p>Want everything on one page? My full CV prints cleanly or saves as a PDF.</p><a class="btn primary" href="cv.html">Open my CV</a></div>
+ </div>
+</section>
+
+<section class="band" id="innovation">
+ <div class="wrap">
+  <h2>Innovation and collaboration</h2>
+  <p class="lead">New ways of making thin films and devices, and the people and labs I work with to get them from an idea to a working sample.</p>
+  <div class="igrid">
+   <div class="icol">
+    <h3 class="ih">Process innovations</h3>
+    <ul class="ilist">
+     <li><b>Ambient-air blade coating for millimetre-sized grains</b><span>Meniscus-guided coating that grows highly oriented MAPbI₃ grains in open air, with no additives (ACS Photonics, 2020).</span></li>
+     <li><b>Printing-based two-step conversion</b><span>A printing route that converts PbI₂ fully into perovskite, so the effect of leftover PbI₂ could be isolated (Scientific Reports, 2016).</span></li>
+     <li><b>Soft-lithography printed absorber layers</b><span>PDMS stamps from silicon masters used to print the perovskite layer of hole-transport-free cells (ICMERE, 2015).</span></li>
+     <li><b>Electrospun 1D semiconducting nanostructures</b><span>A method in development at Dalhousie for one-dimensional semiconductor structures.</span></li>
+     <li><b>Thin-Film Lab Mentor</b><span>A free AI mentor and offline toolkit that helps students troubleshoot thin-film recipes on their own.</span></li>
+    </ul>
+   </div>
+   <div class="icol">
+    <h3 class="ih">Collaboration</h3>
+    <ul class="ilist">
+     <li><b>Ajou University, South Korea</b><span>M.Sc. research on printed perovskite solar cells, co-authored with lab colleagues.</span></li>
+     <li><b>Dalhousie University, Canada</b><span>Thin-film photonic and optoelectronic devices, with sputtered contacts and parylene encapsulation.</span></li>
+     <li><b>Industry</b><span>R&amp;D and quality control at GIT Coatings, a marine coatings manufacturer in Dartmouth, and hands-on training for about 10 industry colleagues.</span></li>
+     <li><b>Open to</b><span>Joint work on silicon photonic devices, photodetectors, thin-film transistors, GaN on silicon, sensors and MEMS, advanced packaging, and device reliability.</span></li>
+    </ul>
+   </div>
+  </div>
+  <div class="collab-cta"><p>Have a project where thin-film processing or device testing could help? I'm glad to talk about research collaborations, student projects and industry partnerships.</p><a class="btn primary" href="#contact">Start a conversation</a></div>
+ </div>
+</section>
+
+<section class="band alt" id="proposal">
+ <div class="wrap">
+  <div class="plock">
+   <div class="ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+   <div class="tx"><h3>Research proposal</h3><p>My PhD research proposal is private while it is in progress. I'm happy to share it with prospective supervisors and collaborators on request.</p></div>
+   <div class="acts"><a class="btn primary" href="#contact">Request access</a><a class="btn line" href="https://claude.ai/artifact/LoPDKs6ibPbSHFuVTiST5h" rel="nofollow">Owner sign-in</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="band gallery" id="gallery">
+ <div class="wrap">
+  <h2>Beyond the lab</h2>
+  <p class="lead">Nova Scotia is home: the harbour, the granite coast and the Cabot Trail. On weekends I like to play soccer. Photos from the lab and conferences will join these soon.</p>
+  <div class="gtabs" role="group" aria-label="Filter photos">
+   <button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="harbour" aria-pressed="false">Halifax harbour</button><button type="button" data-f="coast" aria-pressed="false">Coast</button><button type="button" data-f="cabot" aria-pressed="false">Cabot Trail</button>
+  </div>
+  <!-- PHOTOS: put files in assets/gallery/ with these names (JPG, about 1600 px wide). Edit the caption text to match.
+       A tile without its photo shows a placeholder. To add more, copy one <figure> line and change the number. -->
+  <div class="ggrid" id="ggrid">
+   <figure class="gi w" data-cat="harbour" tabindex="0"><img src="assets/gallery/01.jpg" alt="Sailboats racing with red spinnakers in Halifax harbour" loading="lazy"><figcaption><b>Harbour</b>Sailboats in Halifax harbour</figcaption></figure>
+   <figure class="gi t" data-cat="harbour" tabindex="0"><img src="assets/gallery/02.jpg" alt="A single sailboat under a white spinnaker off the boardwalk" loading="lazy"><figcaption><b>Harbour</b>Evening sail</figcaption></figure>
+   <figure class="gi t" data-cat="coast" tabindex="0"><img src="assets/gallery/03.jpg" alt="Mehedi sitting on granite rocks looking out over the Atlantic" loading="lazy"><figcaption><b>Coast</b>Looking out over the Atlantic</figcaption></figure>
+   <figure class="gi w" data-cat="cabot" tabindex="0"><img src="assets/gallery/04.jpg" alt="The Cabot Trail winding along green mountains above the sea" loading="lazy"><figcaption><b>Cape Breton</b>The Cabot Trail</figcaption></figure>
+   <figure class="gi w" data-cat="coast" tabindex="0"><img src="assets/gallery/05.jpg" alt="Path across granite to Peggy's Cove lighthouse" loading="lazy"><figcaption><b>Coast</b>Peggy's Cove</figcaption></figure>
+   <figure class="gi t" data-cat="cabot" tabindex="0"><img src="assets/gallery/07.jpg" alt="Highway through forested Cape Breton highlands" loading="lazy"><figcaption><b>Cape Breton</b>Into the highlands</figcaption></figure>
+   <figure class="gi w" data-cat="coast" tabindex="0"><img src="assets/gallery/06.jpg" alt="Red sandstone cliffs above a pebble beach" loading="lazy"><figcaption><b>Coast</b>Red sandstone cliffs</figcaption></figure>
+   <figure class="gi t" data-cat="cabot" tabindex="0"><img src="assets/gallery/09.jpg" alt="Road toward Pleasant Bay and Cape North on the Cabot Trail" loading="lazy"><figcaption><b>Cape Breton</b>On the way to Pleasant Bay</figcaption></figure>
+   <figure class="gi w" data-cat="coast" tabindex="0"><img src="assets/gallery/08.jpg" alt="Waves breaking on a granite shoreline" loading="lazy"><figcaption><b>Coast</b>Granite shoreline</figcaption></figure>
+   <figure class="gi t" data-cat="coast" tabindex="0"><img src="assets/gallery/10.jpg" alt="Mehedi by the sea on a sunny day" loading="lazy"><figcaption><b>Coast</b>A sunny day by the sea</figcaption></figure>
+  </div>
+  <p class="fbline">More of my travels on my Facebook page, <a href="https://www.facebook.com/share/1ESYUPH1n6/" target="_blank" rel="noopener">Travel Canada ↗</a></p>
+ </div>
+ <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><button class="x" type="button" aria-label="Close">×</button><button class="pv" type="button" aria-label="Previous">‹</button><img alt=""><p></p><button class="nx" type="button" aria-label="Next">›</button></div>
+</section>
+
+<style>
+.alt{background:var(--panel);border-block:1px solid var(--line)}
+.alt .pcard,.alt .sbox,.alt .ebox,.alt .nitem,.alt .rcard{background:var(--bg)}
+.rcard{background:var(--panel)!important}.alt .rcard{background:var(--bg)!important}
+.nlist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.nitem{border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:var(--bg);display:grid;grid-template-columns:minmax(0,74px) minmax(0,1fr);gap:16px}
+.nitem time{font:600 14px/1.35 "IBM Plex Mono",monospace;color:var(--gold-ink)}
+.nitem h3{margin:0 0 4px;font-size:17px;line-height:1.3}
+.nitem p{margin:0;color:var(--muted);font-size:15px}
+.ntag{display:inline-block;font-size:12.5px;font-weight:600;color:var(--teal);margin-bottom:4px}
+.nlist .old{display:none}.nlist.all .old{display:grid}
+.nmore{margin-top:16px;min-height:44px;padding:0 18px;border-radius:10px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:600 15px "IBM Plex Sans",sans-serif;cursor:pointer}
+.nmore:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media(max-width:760px){.nlist{grid-template-columns:1fr}}
+</style>
+
+<style>
+.rgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.rcard{border:1px solid var(--line);border-radius:16px;padding:22px;background:var(--bg);display:flex;flex-direction:column;gap:10px}
+.rcard .fig{font:600 30px/1 "IBM Plex Mono",monospace;color:var(--gold-ink)}
+.rcard h3{margin:0;font-size:19px;line-height:1.25}
+.rcard p{margin:0;color:var(--muted);font-size:15.5px}
+.rcard .src{font-size:13.5px;color:var(--muted);margin-top:auto;padding-top:8px;border-top:1px solid var(--line)}
+@media(max-width:900px){.rgrid{grid-template-columns:1fr}}
+.rprof{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:0 0 28px}
+.rbox{border:1px solid var(--line);border-radius:16px;padding:20px 22px;background:var(--panel)}
+.rbox h3{margin:0 0 10px;font-size:17px}
+.rbox ul{margin:0;padding-left:18px;color:var(--muted);font-size:15px}.rbox li{margin:4px 0}
+.rbox .chips{margin-top:0}
+.rhl{font-size:19px;margin:0 0 14px}
+@media(max-width:760px){.rprof{grid-template-columns:1fr}}
+</style>
+
+<style>
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.pcard{border:1px solid var(--line);border-radius:18px;background:var(--panel);overflow:hidden;display:flex;flex-direction:column}
+.pcard .pic{aspect-ratio:16/9;background:var(--navy);display:block;position:relative}
+.pcard .pic img,.pcard .pic svg{width:100%;height:100%;object-fit:cover;display:block}
+.pcard .body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.status{align-self:flex-start;font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px}
+.s-live{background:color-mix(in srgb,#1aa36a 16%,transparent);color:light-dark(#11734b,#5fd6a0)}
+.s-dev{background:#e3a72f;color:#1b1400;font-weight:700;display:inline-flex;align-items:center;gap:7px;box-shadow:0 0 0 3px color-mix(in srgb,#e3a72f 28%,transparent)}.s-dev::before{content:"";width:8px;height:8px;border-radius:50%;background:#1b1400;animation:sdev 1.6s ease-in-out infinite}@keyframes sdev{50%{opacity:.25}}@media (prefers-reduced-motion:reduce){.s-dev::before{animation:none}}
+.s-plan{background:color-mix(in srgb,var(--muted) 16%,transparent);color:var(--muted)}
+.pcard h3{margin:0;font-size:20px;line-height:1.25}
+.pcard p{margin:0;color:var(--muted);font-size:15.5px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:13px;border:1px solid var(--line);border-radius:6px;padding:2px 8px;color:var(--muted)}
+.pcard .act{margin-top:auto;padding-top:6px;display:flex;flex-wrap:wrap;gap:10px}
+.pcard .act a{font-weight:600;text-decoration:none;color:var(--teal);min-height:44px;display:inline-flex;align-items:center}
+.ad-slot{display:none}
+@media(max-width:980px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.pgrid{grid-template-columns:1fr}}
+</style>
+
+<style>
+.tl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:0}
+.tl li{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:24px;padding:22px 0;border-top:1px solid var(--line)}
+.tl li:first-child{border-top:0;padding-top:4px}
+.when{color:var(--muted);font-size:14.5px;white-space:nowrap}
+.tl h3{margin:0 0 2px;font-size:19px}
+.org{color:var(--teal);font-weight:600;font-size:15.5px;margin:0 0 8px}
+.tl ul{margin:0;padding-left:18px;color:var(--ink)}
+.tl ul li{display:list-item;padding:0;border:0;margin:3px 0}
+.roles{color:var(--muted);font-size:14.5px;margin:0 0 8px}
+@media(max-width:700px){.tl li{grid-template-columns:1fr;gap:4px}}
+</style>
+
+<style>
+.sgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.sbox{border:1px solid var(--line);border-radius:16px;padding:20px;background:var(--panel)}
+.sbox h3{margin:0 0 10px;font-size:17px}
+.sbox ul{margin:0;padding-left:18px;color:var(--muted);font-size:15px}
+.sbox li{margin:3px 0}
+@media(max-width:900px){.sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.sgrid{grid-template-columns:1fr}}
+</style>
+
+<style>
+.swgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.swbox{border:1px solid var(--line);border-radius:16px;padding:20px;background:var(--panel)}
+.swbox h3{margin:0 0 4px;font-size:17px;display:flex;align-items:center;gap:10px}
+.swbox h3 svg{flex:none;width:26px;height:26px;color:var(--gold-ink)}
+.swbox p.c{margin:0 0 12px;color:var(--muted);font-size:14.5px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.chips li{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:14.5px;background:var(--bg)}
+.chips li small{color:var(--muted)}
+@media(max-width:900px){.swgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.swgrid{grid-template-columns:1fr}}
+</style>
+
+<style>
+.pubs{list-style:none;margin:0;padding:0}
+.pubs li{padding:18px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,64px) minmax(0,1fr);gap:18px}
+.pubs li:first-child{border-top:0}
+.yr{font:600 16px/1.5 "IBM Plex Mono",monospace;color:var(--gold-ink)}
+.pubs .t{font-weight:600;line-height:1.4}
+.pubs .a{font-size:15px;margin-top:4px}
+.pubs .a b{color:var(--teal)}
+.pubs .m,.pubs .n{color:var(--muted);font-size:14.5px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.pl{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border-radius:8px;font:600 14px "IBM Plex Sans",sans-serif;text-decoration:none;border:1.5px solid var(--line);color:var(--ink);background:var(--panel);cursor:pointer}
+.pl.read{border-color:var(--teal);color:var(--teal)}
+.pl.pdf{background:var(--gold);border-color:var(--gold);color:#1a1405}
+.pl:hover{border-color:var(--gold)}
+.pl.done{border-color:var(--teal);color:var(--teal)}
+.pgroup{font-size:18px;margin:30px 0 4px;color:var(--teal);display:flex;align-items:baseline;gap:10px}
+.pgroup small{color:var(--muted);font-weight:400;font-size:14px}
+.pgroup:first-of-type{margin-top:8px}
+.more{margin-top:22px;color:var(--muted)}
+.cites{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;font:600 13.5px "IBM Plex Mono",monospace;color:var(--gold-ink);background:color-mix(in srgb,var(--gold) 14%,transparent)}
+#live-note{display:none;font-size:14px}
+@media(max-width:560px){.pubs li{grid-template-columns:1fr;gap:4px}}
+</style>
+
+<style>
+.ggrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:190px;gap:14px;grid-auto-flow:dense}
+.gi{position:relative;margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(150deg,#13233d,#0a1424);cursor:zoom-in;padding:0;font:inherit;color:inherit;text-align:left}
+.gi.w{grid-column:span 2}.gi.t{grid-row:span 2}
+.gi img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.gi:hover img{transform:scale(1.04)}
+.gi .ph{position:absolute;inset:0;display:grid;place-items:center;color:#5d7396}
+.gi .ph svg{width:46px;height:46px}
+.gi figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 10px;background:linear-gradient(transparent,rgba(5,10,20,.85));color:#fff;font-size:14px}
+.gi figcaption b{display:block;color:var(--gold);font:600 11.5px "IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase}
+.gtabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.gtabs button{min-height:38px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);font:600 14px "IBM Plex Sans",sans-serif;cursor:pointer}
+.gtabs button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.lb{position:fixed;inset:0;z-index:20;background:rgba(4,8,16,.92);display:none;align-items:center;justify-content:center;flex-direction:column;gap:12px;padding:20px}
+.lb.open{display:flex}
+.lb img{max-width:min(1100px,94vw);max-height:80vh;border-radius:10px}
+.lb p{color:#dfe7f2;margin:0;text-align:center;max-width:70ch}
+.lb button{position:absolute;background:rgba(255,255,255,.1);border:0;color:#fff;width:48px;height:48px;border-radius:50%;font-size:24px;cursor:pointer}
+.lb .x{top:16px;right:16px}.lb .pv{left:16px;top:50%}.lb .nx{right:16px;top:50%}
+@media(max-width:900px){.ggrid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:160px}}
+@media(max-width:480px){.gi.w{grid-column:span 2}.ggrid{grid-auto-rows:140px}}
+</style>
+
+<style>
+.fbline{margin:22px 0 0;color:var(--muted);font-size:15.5px}.fbline a{font-weight:600}
+.edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.ebox{border:1px solid var(--line);border-radius:16px;padding:22px;background:var(--panel)}
+.ebox h3{margin:0 0 12px;font-size:18px}
+.ebox ul{list-style:none;margin:0;padding:0}
+.ebox li{padding:9px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:14px}
+.ebox li:first-child{border-top:0}
+.ebox li span:last-child{color:var(--muted);white-space:nowrap;font-size:14.5px}
+@media(max-width:760px){.edu{grid-template-columns:1fr}.ebox li{flex-direction:column;gap:0}}
+</style>
+
+<style>
+.tgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.tbox{border:1px solid var(--line);border-radius:16px;padding:22px;background:var(--panel)}
+.tbox .fig{font:600 30px/1 "IBM Plex Mono",monospace;color:var(--gold-ink);margin-bottom:8px}
+.tbox h3{margin:0 0 6px;font-size:18px}
+.tbox p{margin:0;color:var(--muted);font-size:15.5px}
+.cvbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:28px;padding:20px 22px;border-radius:16px;background:var(--navy);color:#fff}
+.cvbar p{margin:0;color:#c9d4e3}
+@media(max-width:900px){.tgrid{grid-template-columns:1fr}}
+</style>
+
+<style>
+.igrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.icol h3.ih{font-size:19px;margin:0 0 14px}
+.ilist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.ilist li{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:var(--panel)}
+.ilist b{display:block;font-size:16.5px;margin-bottom:2px}
+.ilist span{color:var(--muted);font-size:15px}
+.collab-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:28px;padding:20px 22px;border-radius:16px;border:1.5px dashed var(--gold);background:color-mix(in srgb,var(--gold) 8%,transparent)}
+.collab-cta p{margin:0;max-width:62ch}
+@media(max-width:900px){.igrid{grid-template-columns:1fr}}
+</style>
+
+<style>
+.plock{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;padding:24px;border-radius:16px;border:1px solid var(--line);background:var(--panel)}
+.plock .ic{flex:none;width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--navy);color:var(--gold)}
+.plock .tx{flex:1 1 320px}.plock h3{margin:0 0 4px;font-size:19px}.plock p{margin:0;color:var(--muted);font-size:15.5px;max-width:62ch}
+.plock .acts{display:flex;flex-wrap:wrap;gap:10px}
+.btn.line{border-color:var(--line);color:var(--ink)}
+</style>
+
+<style>
+.contact{background:radial-gradient(120% 120% at 90% 0%,#1d3557,var(--navy) 60%);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
+.contact h2{color:#fff}
+.contact p{color:#c9d4e3;max-width:52ch;margin:0}
+.clinks{display:flex;flex-direction:column;gap:12px}
+.clinks a,.clinks button{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;padding:0 20px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);color:#fff;text-decoration:none;font:600 16px "IBM Plex Sans",sans-serif;cursor:pointer;text-align:left;width:100%}
+.clinks a:hover,.clinks button:hover{border-color:var(--gold)}
+.clinks small{color:#9fb0c7;font-weight:400}
+@media(max-width:760px){.contact .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band contact" id="contact">
+ <div class="wrap">
+  <div>
+   <h2>Let's talk</h2>
+   <p>Open to process, device, thin-film and quality engineering roles in semiconductors, photonics and advanced materials, in Canada and abroad. Happy to connect with researchers and students too.</p>
+  </div>
+  <div class="clinks">
+   <a class="em-link" href="#">Email <small class="em-addr">thinfilmlab [at] mehedihasan.ca</small></a>
+   <a href="https://www.linkedin.com/in/mehedi1989" target="_blank" rel="noopener">LinkedIn <small>linkedin.com/in/mehedi1989</small></a>
+   <a href="https://scholar.google.com/citations?user=4tNTBKoAAAAJ" target="_blank" rel="noopener">Google Scholar <small>9 peer-reviewed papers</small></a>
+   <a href="thin-film-lab-mentor/">Thin-Film Lab Mentor <small>Try my free app</small></a>
+  </div>
+ </div>
+</section>
+
+<style>
+.foot{padding:26px max(5vw,16px);color:var(--muted);font-size:14px;background:var(--bg)}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
+.foot a{color:var(--muted)}
+</style>
+<footer class="foot"><div class="wrap">
+ <span>© <span id="yr">2026</span> Mehedi Hasan · Halifax, Nova Scotia</span>
+ <span><a href="privacy.html">Privacy</a> · <a href="thin-film-lab-mentor/terms.html">Terms</a> · <a href="https://claude.ai/artifact/LoPDKs6ibPbSHFuVTiST5h" rel="nofollow" title="Owner only">Owner</a></span>
+</div></footer>
+
+<style>
+.cm{width:min(440px,calc(100vw - 32px));padding:0;border:1px solid rgba(255,255,255,.14);border-radius:18px;background:radial-gradient(120% 120% at 90% 0%,#1d3557,var(--navy) 60%);color:#fff;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.cm::backdrop{background:rgba(5,10,20,.6);backdrop-filter:blur(3px)}
+.cm .in{padding:24px 22px 22px}
+.cm .hd{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:6px}
+.cm h2{color:#fff;font-size:26px;margin:0}
+.cm p{color:#c9d4e3;margin:0 0 18px;font-size:15.5px}
+.cm .x{flex:none;width:44px;height:44px;border-radius:10px;border:1px solid rgba(255,255,255,.18);background:none;color:#fff;font-size:22px;line-height:1;cursor:pointer}
+.cm .row{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:56px;padding:8px 8px 8px 16px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);margin-top:10px;color:#fff;text-decoration:none;font-weight:600}
+.cm a.row:hover{border-color:var(--gold)}
+.cm .row small{display:block;color:#9fb0c7;font-weight:400;font-size:14px;overflow-wrap:anywhere}
+.cm .enote{margin:16px 0 0;font-size:14.5px;color:#9fb0c7}
+.cm .row button{flex:none;min-height:40px;padding:0 14px;border-radius:9px;border:0;background:var(--gold);color:#1a1405;font:600 14.5px "IBM Plex Sans",sans-serif;cursor:pointer}
+@media(prefers-reduced-motion:no-preference){.cm[open]{animation:cmin .18s ease-out}@keyframes cmin{from{opacity:0;transform:translateY(8px)}}}
+</style>
+<dialog class="cm" id="cmodal" aria-labelledby="cm-t">
+ <div class="in">
+  <div class="hd"><h2 id="cm-t">Get in touch</h2><button type="button" class="x" aria-label="Close">×</button></div>
+  <p>Open to process, device, thin-film and quality engineering roles, research collaborations and student questions. Email or LinkedIn is the quickest way to reach me.</p>
+    <div class="row"><span>Email <small class="em-addr">thinfilmlab [at] mehedihasan.ca</small></span><button type="button" class="em-copy">Copy</button></div>
+  <a class="row" href="https://www.linkedin.com/in/mehedi1989" target="_blank" rel="noopener"><span>LinkedIn <small>linkedin.com/in/mehedi1989</small></span><span aria-hidden="true">↗</span></a>
+  <a class="row" href="https://scholar.google.com/citations?user=4tNTBKoAAAAJ" target="_blank" rel="noopener"><span>Google Scholar <small>Publications and citations</small></span><span aria-hidden="true">↗</span></a>
+ </div>
+</dialog>
+
+<script>
+{
+ // grouped menu: click or tap to open, one at a time
+ const dds=[...document.querySelectorAll('.nav .dd')];
+ const closeAll=x=>dds.forEach(d=>{if(d!==x){d.classList.remove('open');d.querySelector('.ddb').setAttribute('aria-expanded','false')}});
+ dds.forEach(d=>{const bt=d.querySelector('.ddb');
+  bt.addEventListener('click',e=>{e.stopPropagation();const o=!d.classList.contains('open');closeAll(d);d.classList.toggle('open',o);bt.setAttribute('aria-expanded',o)});
+  d.querySelectorAll('.menu a').forEach(a=>a.addEventListener('click',()=>closeAll()))});
+ document.addEventListener('click',e=>{if(!e.target.closest('.dd'))closeAll()});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeAll()});
+ // contact popup: every "#contact" link opens it
+ const cm=document.getElementById('cmodal');
+ if(cm&&cm.showModal){
+  document.querySelectorAll('a[href="#contact"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();closeAll();cm.showModal()}));
+  cm.querySelector('.x').onclick=()=>cm.close();
+  cm.addEventListener('click',e=>{if(e.target===cm)cm.close()});
+  }
+ // email: assembled by script so simple scrapers don't find it
+ {const a=['thinfilmlab','mehedihasan.ca'].join('@');
+  document.querySelectorAll('.em-addr').forEach(e=>e.textContent=a);
+  document.querySelectorAll('.em-link').forEach(l=>l.href='mailto:'+a);
+  document.querySelectorAll('.em-copy').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(a);b.textContent='Copied'}catch(err){const r=document.createRange();r.selectNodeContents(b.previousElementSibling.querySelector('.em-addr'));const sl=getSelection();sl.removeAllRanges();sl.addRange(r);b.textContent='Selected'}setTimeout(()=>b.textContent='Copy',1600)}))}
+ // die array on the TFT wafer card
+ const t=document.getElementById('tft-dies');
+ if(t){let s='';for(let r=0;r<9;r++)for(let c=0;c<6;c++){const x=118+c*14,y=34+r*13;if((x+5-160)**2+(y+5-90)**2<66**2)s+=`<rect x="${x}" y="${y}" width="12" height="11" rx="1" fill="#2c4a7a" stroke="#4cc9c0" stroke-width=".6"/>`}t.innerHTML=s}
+ document.getElementById('yr').textContent=new Date().getFullYear();
+ const nm=document.getElementById('nmore'),nl=document.getElementById('nlist');
+ if(nm&&nl){if(!nl.querySelector('.old'))nm.hidden=true;nm.addEventListener('click',()=>{const o=nl.classList.toggle('all');nm.textContent=o?'Show fewer':'Show all updates';nm.setAttribute('aria-expanded',o)})}
+ // live per-paper citation counts from OpenAlex; page keeps its typed-in numbers if this fails
+ {const rows=[...document.querySelectorAll('.pubs li')].map(li=>{const m=(li.querySelector('.m')||{}).textContent||'';const d=m.match(/doi:(\S+)/i);return d?{li,doi:d[1].replace(/[.,;]+$/,'').toLowerCase()}:null}).filter(Boolean);
+  if(rows.length&&window.fetch){const ctl=new AbortController();setTimeout(()=>ctl.abort(),8000);
+   fetch('https://api.openalex.org/works?filter=doi:'+rows.map(r=>r.doi).join('%7C')+'&select=doi,cited_by_count&per-page=50',{signal:ctl.signal}).then(r=>r.ok?r.json():Promise.reject()).then(j=>{const by={};(j.results||[]).forEach(w=>{if(w.doi)by[String(w.doi).toLowerCase().replace('https://doi.org/','')]=Number(w.cited_by_count)||0});let n=0;rows.forEach(r=>{const c=by[r.doi];if(c===undefined)return;const acts=r.li.querySelector('.acts');if(!acts)return;const s=document.createElement('span');s.className='cites';s.textContent=c===1?'Cited once':'Cited '+c+' times';acts.appendChild(s);n++});if(n)document.getElementById('live-note').style.display='block'}).catch(()=>{})}}
+ // copy citation
+ document.querySelectorAll('.pl.cite').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.cite);b.textContent='Copied';b.classList.add('done');setTimeout(()=>{b.textContent='Copy citation';b.classList.remove('done')},1800)}catch(e){prompt('Copy citation:',b.dataset.cite)}}));
+ // gallery: placeholders, filter, lightbox
+ const ph='<div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg></div>';
+ const figs=[...document.querySelectorAll('#ggrid .gi')];
+ figs.forEach(f=>{const im=f.querySelector('img');const miss=()=>{im.remove();f.insertAdjacentHTML('afterbegin',ph);f.dataset.empty='1';f.style.cursor='default'};if(im.complete&&!im.naturalWidth)miss();else im.addEventListener('error',miss)});
+ document.querySelectorAll('.gtabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.gtabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));figs.forEach(f=>f.hidden=!(b.dataset.f==='all'||f.dataset.cat===b.dataset.f))}));
+ const lb=document.getElementById('lb');
+ if(lb){const li=lb.querySelector('img'),lp=lb.querySelector('p');let cur=0;
+  const shown=()=>figs.filter(f=>!f.hidden&&!f.dataset.empty);
+  const show=i=>{const L=shown();if(!L.length)return;cur=(i+L.length)%L.length;const f=L[cur],im=f.querySelector('img');li.src=im.src;li.alt=im.alt;lp.textContent=f.querySelector('figcaption').innerText.replace('\n',' · ');lb.classList.add('open')};
+  figs.forEach(f=>{const go=()=>{if(f.dataset.empty)return;show(shown().indexOf(f))};f.addEventListener('click',go);f.addEventListener('keydown',e=>{if(e.key==='Enter')go()})});
+  lb.querySelector('.x').onclick=()=>lb.classList.remove('open');lb.querySelector('.pv').onclick=()=>show(cur-1);lb.querySelector('.nx').onclick=()=>show(cur+1);
+  lb.addEventListener('click',e=>{if(e.target===lb)lb.classList.remove('open')});
+  document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')lb.classList.remove('open');if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)})}
+}
+</script>
+<style>
+.zoomable{cursor:zoom-in}.pcard .pic .zhint{position:absolute;right:10px;bottom:10px;background:rgba(11,22,40,.82);color:#fff;font-size:12.5px;padding:4px 9px;border-radius:999px}
+.certthumb{display:block;margin-top:10px;width:180px;max-width:100%;border:1px solid var(--line);border-radius:8px;overflow:hidden}.certthumb img{display:block;width:100%;height:auto}
+.ebox li span:first-child{flex:1;min-width:0}.pcard .tagline{font-weight:600}.ongoogle{display:inline-block;margin-left:6px;background:#f3c64a;color:#1b1400;font-size:12.5px;font-weight:700;padding:2px 9px;border-radius:999px;white-space:nowrap}
+#zoom{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh}#zoom::backdrop{background:rgba(6,12,24,.86)}#zoom img{display:block;max-width:96vw;max-height:90vh;height:auto;border-radius:8px;background:#fff}#zoom .x{position:fixed;top:14px;right:18px;font-size:32px;line-height:1;color:#fff;background:none;border:0;cursor:pointer}
+</style>
+<dialog id="zoom" aria-label="Image viewer"><button class="x" type="button" aria-label="Close">×</button><img alt=""></dialog>
+<script>
+{const z=document.getElementById('zoom');if(z){const zi=z.querySelector('img');document.querySelectorAll('a.zoomable').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const im=a.querySelector('img');zi.src=a.getAttribute('href');zi.alt=im?im.alt:'';z.showModal()}));z.querySelector('.x').onclick=()=>z.close();z.addEventListener('click',e=>{if(e.target===z||e.target===zi)z.close()})}}
+</script>
+</body>
+</html>

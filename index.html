@@ -29,8 +29,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
-<!-- Umami analytics. Replace UMAMI_WEBSITE_ID with the Website ID from cloud.umami.is > Settings > Websites > mehedihasan.ca (see LAUNCH-GUIDE.md). -->
-<script defer src="https://cloud.umami.is/script.js" data-website-id="UMAMI_WEBSITE_ID" data-domains="mehedihasan.ca,www.mehedihasan.ca"></script>
+<!-- GoatCounter analytics (privacy-friendly, no cookies). Only counts on the real domain. -->
+<script>if(/(^|\.)mehedihasan\.ca$/.test(location.hostname)){var g=document.createElement('script');g.async=1;g.src='https://gc.zgo.at/count.js';g.dataset.goatcounter='https://mehedihasan.goatcounter.com/count';document.head.appendChild(g)}</script>
 <style>
 /* VOICE: calm, precise engineer; industry-ready, research depth.
    IDEA: a process traveler: each section is a step a wafer passes through, from materials to devices to quality.
@@ -686,8 +686,10 @@ h2{font-size:clamp(26px,3.6vw,36px);line-height:1.1;margin:0 0 8px;text-wrap:bal
 </style>
 <footer class="foot"><div class="wrap">
  <span>© <span id="yr">2026</span> Mehedi Hasan · Halifax, Nova Scotia</span>
+ <span class="visits" id="visits" hidden>Visitors: <span id="visits-n"></span></span>
  <span><a href="privacy.html">Privacy</a> · <a href="thin-film-lab-mentor/terms.html">Terms</a> · <a href="https://claude.ai/artifact/LoPDKs6ibPbSHFuVTiST5h" rel="nofollow" title="Owner only">Owner</a></span>
 </div></footer>
+<script>fetch('https://mehedihasan.goatcounter.com/counter/TOTAL.json').then(function(r){return r.ok?r.json():null}).then(function(d){if(d&&d.count){document.getElementById('visits-n').textContent=d.count;document.getElementById('visits').hidden=false}}).catch(function(){});</script>
 
 <style>
 .cm{width:min(440px,calc(100vw - 32px));padding:0;border:1px solid rgba(255,255,255,.14);border-radius:18px;background:radial-gradient(120% 120% at 90% 0%,#1d3557,var(--navy) 60%);color:#fff;box-shadow:0 24px 60px rgba(0,0,0,.5)}

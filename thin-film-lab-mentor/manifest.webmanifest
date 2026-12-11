@@ -1,12 +1,12 @@
 {
   "name": "Thin-Film Lab Mentor",
   "short_name": "TF Mentor",
-  "description": "Offline thin-film, solar cell and photodetector toolkit.",
+  "description": "Semiconductor thin-film process engineering workspace: calculators, research library and a free AI mentor. Works offline.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#d52b1e",
+  "theme_color": "#171e26",
   "icons": [
     {
       "src": "icons/icon-192.png",

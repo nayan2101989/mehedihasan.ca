@@ -48,3 +48,8 @@ fetch('https://mehedihasan.goatcounter.com/counter/TOTAL.json').then(function(r)
   document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')lb.classList.remove('open');if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)})}
 }
 {const z=document.getElementById('zoom');if(z){const zi=z.querySelector('img');document.querySelectorAll('a.zoomable').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const im=a.querySelector('img');zi.src=a.getAttribute('href');zi.alt=im?im.alt:'';z.showModal()}));z.querySelector('.x').onclick=()=>z.close();z.addEventListener('click',e=>{if(e.target===z||e.target===zi)z.close()})}}
+{const ok=/(^|\.)mehedihasan\.ca$|^localhost$|^127\.0\.0\.1$/.test(location.hostname);
+ const load=()=>{if(window.__mhEdit)return window.__mhEdit.open();const s=document.createElement('script');s.src='/assets/edit.js?v=1';document.body.appendChild(s)};
+ if(ok){document.querySelectorAll('[data-edit-w]').forEach(w=>w.hidden=false);
+  document.querySelectorAll('a[data-edit]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();load()}));
+  if(location.hash==='#edit')load()}}

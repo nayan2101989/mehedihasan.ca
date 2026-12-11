@@ -58,6 +58,7 @@ h2{font-size:clamp(26px,3.6vw,36px);line-height:1.1;margin:0 0 8px;text-wrap:bal
 .about p{max-width:68ch;margin:0 0 14px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 .chips span{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 12px;font-size:14px}
+.about p.side{margin:22px 0 0;font-size:15px;color:var(--muted)}
 @media(max-width:700px){.about .wrap{grid-template-columns:1fr}.photo{max-width:200px}}
 .alt{background:var(--panel);border-block:1px solid var(--line)}
 .alt .pcard,.alt .sbox,.alt .ebox,.alt .nitem,.alt .rcard{background:var(--bg)}
@@ -86,7 +87,7 @@ h2{font-size:clamp(26px,3.6vw,36px);line-height:1.1;margin:0 0 8px;text-wrap:bal
 .rbox .chips{margin-top:0}
 .rhl{font-size:19px;margin:0 0 14px}
 @media(max-width:760px){.rprof{grid-template-columns:1fr}}
-.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .pcard{border:1px solid var(--line);border-radius:18px;background:var(--panel);overflow:hidden;display:flex;flex-direction:column}
 .pcard .pic{aspect-ratio:16/9;background:var(--navy);display:block;position:relative}
 .pcard .pic img,.pcard .pic svg{width:100%;height:100%;object-fit:cover;display:block}

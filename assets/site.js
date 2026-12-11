@@ -53,3 +53,5 @@ fetch('https://mehedihasan.goatcounter.com/counter/TOTAL.json').then(function(r)
  if(ok){document.querySelectorAll('[data-edit-w]').forEach(w=>w.hidden=false);
   document.querySelectorAll('a[data-edit]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();load()}));
   if(location.hash==='#edit')load()}}
+/* WhatsApp: number assembled only on tap, so it is not in the page source */
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-wa]');if(!a)return;e.preventDefault();const n=['1','902','402','9578'].join('');window.open('https://wa.me/'+n,'_blank','noopener')});

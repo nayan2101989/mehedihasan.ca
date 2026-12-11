@@ -262,3 +262,10 @@ main .phead + .band{padding-top:clamp(24px,3.5vw,44px)}
 @media(max-width:680px){.hid{grid-template-columns:1fr}.portrait{max-width:210px}}
 @media(max-width:980px){.explore{grid-template-columns:repeat(2,minmax(0,1fr))}.hnews{grid-template-columns:1fr}}
 @media(max-width:560px){.explore{grid-template-columns:1fr}}
+.socials h3{margin:18px 0 10px;font-size:18px;color:#fff}
+.sic{display:flex;flex-wrap:wrap;gap:12px}
+.sic a{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--gold);color:#1a1405;text-decoration:none;transition:transform .15s}
+.sic a:hover{transform:translateY(-2px)}
+.sic svg{width:24px;height:24px}
+.clinks .socials a{width:48px;min-height:48px;padding:0;justify-content:center;border:0;background:var(--gold);color:#1a1405}
+.foot .fsoc .sic{gap:8px}.foot .fsoc .sic a{width:36px;height:36px;background:var(--navy);color:#fff}.foot .fsoc svg{width:18px;height:18px}

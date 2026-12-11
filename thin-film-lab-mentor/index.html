@@ -21,8 +21,8 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Thin-Film Lab Mentor","url":"https://mehedihasan.ca/thin-film-lab-mentor/","description":"Created by Mehedi Hasan. Free thin-film, perovskite solar cell and photodetector toolkit: calculators, J–V analysis, defect tables and a research library. Works offline.","applicationCategory":"EducationalApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"CAD"},"creator":{"@type":"Person","name":"Mehedi Hasan","address":{"@type":"PostalAddress","addressLocality":"Halifax","addressRegion":"NS","addressCountry":"CA"},"sameAs":["https://www.linkedin.com/in/mehedi1989"]}}</script>
 <meta name="theme-color" content="#d52b1e">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png?v=2">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=2">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="TF Mentor">
@@ -48,6 +48,7 @@
 body{background:var(--bg);color:var(--ink);font:15px/1.6 var(--f-body);
   padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 40px}
 .wrap{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:22px}
+.wrap>*{order:10}.wrap>.banner{order:1}.wrap>header{order:2}.wrap>.askbar{order:3}.wrap>#iosnote{order:4}.wrap>#calcs{order:5}
 header{display:flex;flex-direction:column;gap:6px}
 .brand{display:flex;align-items:center;gap:14px}
 .logo{width:clamp(48px,11vw,64px);height:auto;flex:none;border-radius:22%;box-shadow:0 2px 8px rgba(0,0,0,.18)}
@@ -154,6 +155,10 @@ td:first-child{font-weight:600;white-space:nowrap}
 .ctabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
 .ctab{font:500 13px var(--f-body);border:1px solid var(--line);background:transparent;color:var(--ink);padding:8px 12px;border-radius:8px;cursor:pointer}
 .ctab[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.calc-sel{font:14px var(--f-body);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:8px 10px;width:100%;min-width:0}
+.calc-h{font:700 15px/1.3 var(--f-display);margin:6px 0 0}
+#t-plot svg{width:100%;max-width:560px;height:auto;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+#f-plot svg{width:100%;max-width:560px;height:auto;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
 .fom{width:100%;min-width:640px}
 .fom td:nth-child(2),.fom td:nth-child(3){font-family:var(--f-mono);font-size:13px}
 .safety{border-left:3px solid var(--amber);background:var(--amber-soft);padding:12px 14px;border-radius:0 8px 8px 0;font-size:14px}
@@ -168,6 +173,11 @@ a.btn[aria-disabled="true"]{opacity:.5;pointer-events:none}
 .pill{font:500 12px var(--f-mono);padding:4px 8px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}
 .pill.on{color:#1a7f37;border-color:#1a7f37}
 .pill.off{color:var(--amber);border-color:var(--amber)}
+.chat{background:var(--panel);border:2px solid var(--accent);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.chat-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.chat-head h2{margin:0;font:700 20px/1.2 var(--f-display)}
+.clog{display:flex;flex-direction:column;gap:14px}.clog:empty{display:none}
+.clog .msg.bot{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px;max-width:100%}
+.wrap>#chat{order:3}.wrap>.askbar{order:4}.wrap>#iosnote{order:4}
 #lq{font:15px var(--f-body);color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:11px 12px;width:100%;box-sizing:border-box}
 #lq:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 .hits{display:flex;flex-direction:column;gap:10px;margin-top:12px}
@@ -211,6 +221,14 @@ a.btn[aria-disabled="true"]{opacity:.5;pointer-events:none}
     <div class="stack"><span>spin coating</span><span>meniscus-guided blade coating</span><span>soft lithography</span><span>XRD</span><span>UV-Vis</span><span>FTIR</span><span>AFM</span><span>lithography</span><span>etch</span><span>CVD / ALD</span><span>CMP</span><span>SPC</span></div>
   </header>
 
+  <div class="chat" id="chat" hidden>
+    <div class="chat-head"><h2>Ask the Lab Mentor</h2><span class="pill on">free · no account</span></div>
+    <label for="cq" class="note" id="chint">Describe the film, the recipe and what went wrong, or ask about any thin-film or fab process.</label>
+    <textarea id="cq" placeholder="e.g. FAPbI3 blade-coated at 60 °C, 20 mm/s, film has pinholes near the edges…"></textarea>
+    <div class="row"><span class="status" id="cstat"></span><div class="btns"><button type="button" class="btn ghost" id="cnew">New topic</button><button type="button" class="btn" id="csend">Ask</button></div></div>
+    <div class="clog" id="clog" aria-live="polite"></div>
+    <p class="note">Answers come from an open AI model running on Cloudflare and can be wrong, so check them against your data. Your question is sent to that model but not stored by this app. For graph reading and deeper answers, use the Claude version below.</p>
+  </div>
   <div class="askbar">
     <a class="btn" id="askai" href="https://claude.ai/artifact/Q8DR1sEp3Rtx81SJAu5xgm" target="_blank" rel="noopener">Ask The Lab Mentor</a>
     <span class="pill" id="net">checking…</span>
@@ -268,13 +286,17 @@ a.btn[aria-disabled="true"]{opacity:.5;pointer-events:none}
     <div id="libgroups" class="libgroups"></div>
   </section>
 
-  <section>
+  <section id="calcs">
     <h2>Device calculators</h2>
     <p class="sub">Enter what you measured. Everything is calculated in your browser, no account needed. Example values are filled in; replace them with yours.</p>
     <div class="ctabs" role="tablist">
       <button class="ctab" role="tab" data-p="sc" aria-selected="true">Thin-film solar cell</button>
       <button class="ctab" role="tab" data-p="pd" aria-selected="false">Photodetector</button>
       <button class="ctab" role="tab" data-p="pc" aria-selected="false">Photoconductor physics</button>
+      <button class="ctab" role="tab" data-p="sol" aria-selected="false">Solution prep</button>
+      <button class="ctab" role="tab" data-p="tauc" aria-selected="false">Band gap (Tauc)</button>
+      <button class="ctab" role="tab" data-p="xrd" aria-selected="false">XRD crystallite size</button>
+      <button class="ctab" role="tab" data-p="tft" aria-selected="false">TFT mobility</button>
     </div>
     <div class="calc" id="pan-sc" role="tabpanel">
       <div class="calc-grid">
@@ -329,6 +351,82 @@ a.btn[aria-disabled="true"]{opacity:.5;pointer-events:none}
       <div class="calc-out" id="c-out" aria-live="polite"></div>
       <p class="note" id="c-note"></p>
       <div><button type="button" class="btn ghost" id="c-ask">Ask the mentor about these numbers</button></div>
+    </div>
+    <div class="calc" id="pan-sol" role="tabpanel" hidden>
+      <div class="calc-grid">
+        <label for="m-pre">Recipe<select id="m-pre" class="calc-sel">
+          <option value="mapi">MAPbI₃ (MAI + PbI₂)</option><option value="fapi">FAPbI₃ (FAI + PbI₂)</option><option value="mapb">MAPbBr₃ (MABr + PbBr₂)</option><option value="cspb">CsPbBr₃ (CsBr + PbBr₂)</option><option value="csfa">Cs₀.₀₅FA₀.₉₅PbI₃ (CsI + FAI + PbI₂)</option><option value="pbi">PbI₂ only (two-step)</option><option value="custom">Single compound (enter molar mass)</option></select></label>
+        <label for="m-c">Concentration (M = mol/L)<input id="m-c" type="text" inputmode="decimal" value="0.3"></label>
+        <label for="m-v">Solution volume (mL)<input id="m-v" type="text" inputmode="decimal" value="1"></label>
+        <label for="m-x">Excess of first salt, optional (%)<input id="m-x" type="text" inputmode="decimal" placeholder="e.g. 5 for 5% excess organic salt"></label>
+        <label for="m-mw" id="m-mwl" hidden>Molar mass (g/mol)<input id="m-mw" type="text" inputmode="decimal" value="461.01"></label>
+        <label for="m-pur">Purity, optional (%)<input id="m-pur" type="text" inputmode="decimal" placeholder="default 100"></label>
+      </div>
+      <div class="calc-out" id="m-out" aria-live="polite"></div>
+      <p class="note" id="m-note"></p>
+      <h3 class="calc-h">Dilution (C₁V₁ = C₂V₂)</h3>
+      <div class="calc-grid">
+        <label for="d-c1">Stock concentration C₁ (M)<input id="d-c1" type="text" inputmode="decimal" value="1.0"></label>
+        <label for="d-c2">Target concentration C₂ (M)<input id="d-c2" type="text" inputmode="decimal" value="0.3"></label>
+        <label for="d-v2">Target volume V₂ (mL)<input id="d-v2" type="text" inputmode="decimal" value="1"></label>
+      </div>
+      <div class="calc-out" id="d-out" aria-live="polite"></div>
+      <p class="note">Weigh precursors in a dry, inert atmosphere where possible: MAI, FAI and PbI₂ take up moisture. Lead salts are toxic: wear gloves and work in a fume hood or glovebox.</p>
+    </div>
+    <div class="calc" id="pan-tauc" role="tabpanel" hidden>
+      <div class="calc-grid">
+        <label for="t-type">Transition<select id="t-type" class="calc-sel"><option value="2">Direct allowed: (αhν)²  (perovskites, GaAs)</option><option value="0.5">Indirect allowed: (αhν)^½  (Si, TiO₂ anatase)</option></select></label>
+        <label for="t-col">Second column is<select id="t-col" class="calc-sel"><option value="A">Absorbance</option><option value="T">Transmittance (%)</option></select></label>
+        <label for="t-e1">Fit range from, optional (eV)<input id="t-e1" type="text" inputmode="decimal" placeholder="auto"></label>
+        <label for="t-e2">Fit range to, optional (eV)<input id="t-e2" type="text" inputmode="decimal" placeholder="auto"></label>
+        <label for="t-on">Or: absorption onset λ (nm)<input id="t-on" type="text" inputmode="decimal" placeholder="quick estimate, e.g. 780"></label>
+      </div>
+      <div class="jv-row">
+        <label class="btn ghost" for="t-file">Upload UV-Vis data (.csv / .txt)</label>
+        <input id="t-file" type="file" accept=".csv,.txt,.dat,.tsv,text/plain,text/csv" hidden>
+        <button type="button" class="btn ghost" id="t-demo">Try example data</button>
+      </div>
+      <p class="note" id="t-msg">Two columns: wavelength (nm) and absorbance (or %T). Header lines are skipped. Film thickness is not needed for the band gap: it only scales α, not where the line crosses zero. Your file stays in your browser.</p>
+      <div id="t-plot"></div>
+      <div class="calc-out" id="t-out" aria-live="polite"></div>
+      <p class="note" id="t-note"></p>
+      <div><button type="button" class="btn ghost" id="t-ask">Ask the mentor about this band gap</button></div>
+    </div>
+    <div class="calc" id="pan-xrd" role="tabpanel" hidden>
+      <div class="calc-grid">
+        <label for="x-src">X-ray source<select id="x-src" class="calc-sel"><option value="1.5406">Cu Kα (1.5406 Å)</option><option value="1.7890">Co Kα (1.7890 Å)</option><option value="0.7093">Mo Kα (0.7093 Å)</option><option value="custom">Other (enter λ)</option></select></label>
+        <label for="x-lam" id="x-laml" style="display:none">Wavelength λ (Å)<input id="x-lam" type="text" inputmode="decimal" value="1.5406"></label>
+        <label for="x-2t">Peak position 2θ (°)<input id="x-2t" type="text" inputmode="decimal" value="14.1"></label>
+        <label for="x-fw">Peak FWHM (° 2θ)<input id="x-fw" type="text" inputmode="decimal" value="0.15"></label>
+        <label for="x-in">Instrument broadening, optional (° 2θ)<input id="x-in" type="text" inputmode="decimal" placeholder="from a Si or LaB₆ standard"></label>
+        <label for="x-k">Shape factor K<input id="x-k" type="text" inputmode="decimal" value="0.9"></label>
+      </div>
+      <div class="calc-out" id="x-out" aria-live="polite"></div>
+      <p class="note" id="x-note"></p>
+      <div><button type="button" class="btn ghost" id="x-ask">Ask the mentor about this peak</button></div>
+    </div>
+    <div class="calc" id="pan-tft" role="tabpanel" hidden>
+      <div class="calc-grid">
+        <label for="f-w">Channel width W (µm)<input id="f-w" type="text" inputmode="decimal" value="1000"></label>
+        <label for="f-l">Channel length L (µm)<input id="f-l" type="text" inputmode="decimal" value="50"></label>
+        <label for="f-er">Dielectric constant εr<input id="f-er" type="text" inputmode="decimal" value="3.9" placeholder="SiO₂ 3.9, Al₂O₃ ~9, HfO₂ ~20"></label>
+        <label for="f-t">Dielectric thickness (nm)<input id="f-t" type="text" inputmode="decimal" value="100"></label>
+        <label for="f-ci">Or Ci directly, optional (nF/cm²)<input id="f-ci" type="text" inputmode="decimal" placeholder="overrides εr and thickness"></label>
+        <label for="f-reg">Regime<select id="f-reg" class="calc-sel"><option value="sat">Saturation (|V_D| ≥ |V_G − V_th|)</option><option value="lin">Linear (small V_D)</option></select></label>
+        <label for="f-vd">Drain voltage V_D (V)<input id="f-vd" type="text" inputmode="decimal" value="40"></label>
+        <label for="f-g1">Fit V_G from, optional (V)<input id="f-g1" type="text" inputmode="decimal" placeholder="auto"></label>
+        <label for="f-g2">Fit V_G to, optional (V)<input id="f-g2" type="text" inputmode="decimal" placeholder="auto"></label>
+      </div>
+      <div class="jv-row">
+        <label class="btn ghost" for="f-file">Upload transfer curve (.csv / .txt)</label>
+        <input id="f-file" type="file" accept=".csv,.txt,.dat,.tsv,text/plain,text/csv" hidden>
+        <button type="button" class="btn ghost" id="f-demo">Try example data</button>
+      </div>
+      <p class="note" id="f-msg">Two columns: gate voltage V_G (V) and drain current I_D (A). Header lines are skipped. n- and p-type both work. Your file stays in your browser.</p>
+      <div id="f-plot"></div>
+      <div class="calc-out" id="f-out" aria-live="polite"></div>
+      <p class="note" id="f-note"></p>
+      <div><button type="button" class="btn ghost" id="f-ask">Ask the mentor about this transistor</button></div>
     </div>
   </section>
 
@@ -581,6 +679,213 @@ addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferred=e;ib.styl
 ib.onclick=async()=>{if(!deferred)return;deferred.prompt();await deferred.userChoice.catch(()=>{});deferred=null;ib.style.display="none"};
 const standalone=matchMedia("(display-mode: standalone)").matches||navigator.standalone;
 if(/iphone|ipad|ipod/i.test(navigator.userAgent)&&!standalone)document.getElementById("iosnote").hidden=false;
+{
+ // ---- Solution prep ----
+ const MW={MAI:158.97,FAI:171.97,MABr:111.97,CsBr:212.81,CsI:259.81,PbI2:461.01,PbBr2:367.01};
+ const PRE={mapi:[["MAI",1,1],["PbI2",1,0]],fapi:[["FAI",1,1],["PbI2",1,0]],mapb:[["MABr",1,1],["PbBr2",1,0]],cspb:[["CsBr",1,1],["PbBr2",1,0]],csfa:[["CsI",0.05,1],["FAI",0.95,1],["PbI2",1,0]],pbi:[["PbI2",1,0]]};
+ const NAME={MAI:"MAI",FAI:"FAI",MABr:"MABr",CsBr:"CsBr",CsI:"CsI",PbI2:"PbI₂",PbBr2:"PbBr₂"};
+ const pre=document.getElementById("m-pre"),mwl=document.getElementById("m-mwl");
+ function solCalc(){
+  const c=num("m-c"),v=num("m-v"),x=num("m-x")||0,pur=num("m-pur")||100,out=document.getElementById("m-out"),note=document.getElementById("m-note");
+  mwl.style.display=pre.value==="custom"?"":"none";
+  if([c,v].some(z=>z==null||isNaN(z)||z<=0)||isNaN(x)||x<0||isNaN(pur)||pur<=0||pur>100){out.innerHTML="";note.textContent="Enter a positive concentration and volume; purity between 0 and 100%.";return null}
+  const mol=c*v*1e-3,list=[];let parts;
+  if(pre.value==="custom"){const mw=num("m-mw");if(!mw||isNaN(mw)||mw<=0){out.innerHTML="";note.textContent="Enter the molar mass in g/mol.";return null}parts=[["Compound",1,0,mw]]}
+  else parts=PRE[pre.value].map(([k,s,ex])=>[k,s,ex,MW[k]]);
+  let total=0;const rows=[];
+  for(const [k,s,ex,mw] of parts){const n=mol*s*(ex&&x?1+x/100:1),mg=n*mw*1e3/(pur/100);total+=mg;rows.push([k,mg,mw,s,ex]);
+   list.push([(NAME[k]||k)+" to weigh",fmt(mg,"mg"),`${fmt(c*s*(ex&&x?1+x/100:1))} M × ${v} mL × ${mw} g/mol${pur<100?" ÷ "+pur+"% purity":""}`])}
+  list.push(["Total solids",fmt(total,"mg"),fmt(total/v,"mg/mL")]);
+  cards(out,list);
+  note.textContent=(pre.value==="pbi"?"For two-step: spin PbI₂ first, then convert with MAI or FAI in IPA (typically 8–10 mg/mL). ":"Stoichiometric 1:1 unless you set an excess. ")+"Molar masses: "+rows.map(r=>(NAME[r[0]]||r[0])+" "+r[2]).join(", ")+" g/mol. Dissolve with stirring (often 60–70 °C) and filter through 0.22–0.45 µm PTFE before coating.";
+  return {c,v,rows}
+ }
+ function dilCalc(){const c1=num("d-c1"),c2=num("d-c2"),v2=num("d-v2"),out=document.getElementById("d-out");
+  if([c1,c2,v2].some(z=>z==null||isNaN(z)||z<=0)){out.innerHTML="";return}
+  if(c2>c1){cards(out,[["Not possible","–","target is more concentrated than the stock"]]);return}
+  const v1=c2*v2/c1;cards(out,[["Stock to take V₁",fmt(v1*1000,"µL"),"C₂·V₂ / C₁"],["Solvent to add",fmt((v2-v1)*1000,"µL"),"V₂ − V₁ (approximate, volumes not exactly additive)"]])}
+ ["m-c","m-v","m-x","m-mw","m-pur"].forEach(id=>document.getElementById(id).addEventListener("input",solCalc));pre.addEventListener("change",solCalc);
+ ["d-c1","d-c2","d-v2"].forEach(id=>document.getElementById(id).addEventListener("input",dilCalc));
+ solCalc();dilCalc();
+
+ // ---- Tauc band gap ----
+ let spec=null,last=null;
+ const tmsg=document.getElementById("t-msg"),tout=document.getElementById("t-out"),tnote=document.getElementById("t-note"),tplot=document.getElementById("t-plot");
+ function parse(txt){const r=[];for(const line of txt.split(/\r?\n/)){const f=line.trim().split(/[\s,;\t]+/).map(Number);if(f.length>=2&&isFinite(f[0])&&isFinite(f[1])&&f[0]>0)r.push([f[0],f[1]])}return r}
+ function fit(pts){const n=pts.length;let sx=0,sy=0,sxx=0,sxy=0,syy=0;for(const [x,y] of pts){sx+=x;sy+=y;sxx+=x*x;sxy+=x*y;syy+=y*y}const d=n*sxx-sx*sx;if(!d)return null;const m=(n*sxy-sx*sy)/d,b=(sy-m*sx)/n;const r=(n*sxy-sx*sy)/Math.sqrt(d*(n*syy-sy*sy));return {m,b,r2:r*r}}
+ function tauc(){
+  const on=num("t-on");tout.innerHTML="";tnote.textContent="";
+  if(on&&!isNaN(on)&&on>0&&!spec){cards(tout,[["Band gap (onset estimate)",fmt(1240/on,"eV"),"1240 / λ_onset"]]);tnote.textContent="This is a quick estimate from where absorption starts. Upload the spectrum for a proper Tauc fit.";last={eg:1240/on,method:"onset"};return}
+  if(!spec){last=null;return}
+  const p=+document.getElementById("t-type").value,isT=document.getElementById("t-col").value==="T";
+  let pts=spec.map(([l,a])=>{let A=a;if(isT){if(a<=0)return null;A=2-Math.log10(a)}const E=1240/l;return A>0?[E,Math.pow(A*E,p)]:null}).filter(Boolean).sort((a,b)=>a[0]-b[0]);
+  if(pts.length<8){tmsg.textContent="Not enough usable points (absorbance must be above zero).";return}
+  const ymax=Math.max(...pts.map(q=>q[1]));
+  let e1=num("t-e1"),e2=num("t-e2"),sel,f;
+  if(e1&&e2&&e2>e1){sel=pts.filter(([E])=>E>=e1&&E<=e2);f=sel.length>=3?fit(sel):null}
+  else{ // auto: steepest well-fitting window on the rising edge below 90% of max
+   const edge=pts.filter(q=>q[1]<0.9*ymax);let best=null;const w=Math.max(5,Math.round(edge.length*0.08));
+   for(let i=0;i+w<=edge.length;i++){const win=edge.slice(i,i+w);const ff=fit(win);if(!ff||ff.m<=0||ff.r2<0.98)continue;const mid=win[Math.floor(w/2)][1];if(mid<0.1*ymax)continue;if(!best||ff.m>best.f.m)best={f:ff,win}}
+   if(best){f=best.f;sel=best.win;e1=sel[0][0];e2=sel[sel.length-1][0]}
+  }
+  if(!f||f.m<=0){tmsg.textContent="Could not find a straight rising edge. Set the fit range (eV) by hand, around the steep part of the curve.";draw(pts,null,null);return}
+  const eg=-f.b/f.m;
+  draw(pts,f,[e1,e2],eg);
+  cards(tout,[["Band gap Eg",fmt(eg,"eV"),"x-intercept of the linear fit"],["Absorption edge",fmt(1240/eg,"nm"),"1240 / Eg"],["Fit quality R²",fmt(f.r2),`${sel.length} points, ${fmt(e1)}–${fmt(e2)} eV`]]);
+  const m=[];if(eg<0.5||eg>5)m.push("This value is outside the usual range for thin-film absorbers; check the columns and units.");
+  m.push(p===2?"Direct-gap plot (αhν)² vs hν, the usual choice for halide perovskites (MAPbI₃ about 1.55–1.6 eV).":"Indirect-gap plot (αhν)^½ vs hν.");
+  m.push("Tauc fits shift by about ±0.02 eV with the chosen range and with scattering or sub-gap (Urbach) absorption, so report the range you fitted. Check the value against PL peak position.");
+  tnote.textContent=m.join(" ");last={eg,method:p===2?"direct Tauc":"indirect Tauc",r2:f.r2,e1,e2};
+  if(!num("t-e1"))document.getElementById("t-e1").placeholder="auto: "+fmt(e1);if(!num("t-e2"))document.getElementById("t-e2").placeholder="auto: "+fmt(e2);
+ }
+ function draw(pts,f,rng,eg){const W=560,H=320,m={l:52,r:14,t:14,b:40};
+  const x0=pts[0][0],x1=pts[pts.length-1][0],y1=Math.max(...pts.map(q=>q[1]))*1.05;
+  const X=v=>m.l+(v-x0)/(x1-x0)*(W-m.l-m.r),Y=v=>H-m.b-v/y1*(H-m.t-m.b);
+  let g=`<defs><clipPath id="tclip"><rect x="${m.l}" y="${m.t}" width="${W-m.l-m.r}" height="${H-m.t-m.b}"/></clipPath></defs><line x1="${m.l}" x2="${W-m.r}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--line)"/><line x1="${m.l}" x2="${m.l}" y1="${m.t}" y2="${H-m.b}" stroke="var(--line)"/>`;
+  if(rng)g+=`<rect x="${X(rng[0])}" y="${m.t}" width="${Math.max(1,X(rng[1])-X(rng[0]))}" height="${H-m.t-m.b}" fill="var(--accent-soft)"/>`;
+  g+=`<polyline clip-path="url(#tclip)" points="${pts.map(q=>X(q[0]).toFixed(1)+","+Y(q[1]).toFixed(1)).join(" ")}" fill="none" stroke="var(--ink)" stroke-width="1.6"/>`;
+  if(f&&eg){const xa=Math.max(x0,eg),xb=Math.min(x1,(y1-f.b)/f.m);g+=`<line clip-path="url(#tclip)" x1="${X(xa)}" y1="${Y(f.m*xa+f.b)}" x2="${X(xb)}" y2="${Y(f.m*xb+f.b)}" stroke="var(--accent)" stroke-width="2.4" stroke-dasharray="6 4"/>`;
+   if(eg>=x0&&eg<=x1)g+=`<circle cx="${X(eg)}" cy="${Y(0)}" r="5" fill="var(--accent)"/><text x="${X(eg)+8}" y="${Y(0)-10}" font-size="13" fill="var(--accent)">Eg ≈ ${(+eg.toFixed(3))} eV</text>`}
+  for(let k=0;k<=4;k++){const v=x0+(x1-x0)*k/4;g+=`<text x="${X(v)}" y="${H-m.b+15}" text-anchor="middle" font-size="11" fill="var(--muted)">${v.toFixed(2)}</text>`}
+  g+=`<text x="${(W+m.l)/2}" y="${H-6}" text-anchor="middle" font-size="12" fill="var(--muted)">Photon energy hν (eV)</text><text transform="translate(14 ${(H-m.b+m.t)/2}) rotate(-90)" text-anchor="middle" font-size="12" fill="var(--muted)">(αhν)^n (a.u.)</text>`;
+  tplot.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Tauc plot with linear fit to the absorption edge">${g}</svg>`}
+ document.getElementById("t-file").onchange=async e=>{const fl=e.target.files[0];e.target.value="";if(!fl)return;
+  try{const r=parse(await fl.text());if(r.length<8){tmsg.textContent="Could not find at least 8 numeric rows with wavelength and absorbance.";return}
+   if(r.every(q=>q[0]<20))r.forEach(q=>q[0]=1240/q[0]); // energy given in eV
+   spec=r;tmsg.textContent=`Read ${r.length} points from ${fl.name}. Shaded band = points used for the fit; dashed line = fit; dot = band gap.`;tauc()}
+  catch(err){tmsg.textContent="Could not read that file. Save it as plain CSV or TXT and try again."}};
+ document.getElementById("t-demo").onclick=()=>{const r=[];for(let l=500;l<=900;l+=2){const E=1240/l,eg=1.6;const a=(E>eg?0.25*Math.sqrt(E-eg)/E*6:0)+0.02*Math.exp((E-eg)/0.03>0?0:(E-eg)/0.03)+0.01;r.push([l,a])}
+  spec=r;document.getElementById("t-type").value="2";document.getElementById("t-col").value="A";tmsg.textContent="Example: simulated MAPbI₃ film with a 1.60 eV direct gap. Upload your own file to replace it.";tauc()};
+ ["t-type","t-col"].forEach(id=>document.getElementById(id).addEventListener("change",tauc));
+ ["t-e1","t-e2","t-on"].forEach(id=>document.getElementById(id).addEventListener("input",tauc));
+ document.getElementById("t-ask").onclick=()=>{if(!last){tmsg.textContent="Upload a spectrum, try the example, or enter an onset wavelength first.";return}
+  askWith("characterize",`My UV-Vis gives a band gap of ${fmt(last.eg,"eV")} (${last.method}${last.r2?`, fit ${fmt(last.e1)}-${fmt(last.e2)} eV, R2 ${fmt(last.r2)}`:""}). Is this reasonable, and what could shift it? Material, composition and how the film was made: `)};
+}
+
+{
+ // ---- XRD Scherrer ----
+ const xs=document.getElementById("x-src"),xl=document.getElementById("x-laml");let xlast=null;
+ function xrd(){
+  xl.style.display=xs.value==="custom"?"":"none";
+  const lam=(xs.value==="custom"?num("x-lam"):+xs.value),tt=num("x-2t"),fw=num("x-fw"),ins=num("x-in")||0,K=num("x-k")||0.9;
+  const out=document.getElementById("x-out"),note=document.getElementById("x-note");
+  if([lam,tt,fw].some(v=>v==null||isNaN(v)||v<=0)||tt>=180||isNaN(ins)||ins<0){out.innerHTML="";note.textContent="Enter a positive 2θ (below 180°), FWHM and wavelength.";xlast=null;return}
+  if(ins>=fw){out.innerHTML="";note.textContent="Instrument broadening must be smaller than the measured FWHM. If they are close, the peak is instrument-limited and the crystallites are too large for Scherrer.";xlast=null;return}
+  const r=Math.PI/180,th=tt/2*r,b=Math.sqrt(fw*fw-ins*ins)*r,lnm=lam/10;
+  const D=K*lnm/(b*Math.cos(th)),d=lam/(2*Math.sin(th)),eps=b/(4*Math.tan(th));
+  cards(out,[["Crystallite size D",fmt(D,"nm"),"Kλ / (β cos θ)"],["d-spacing",fmt(d,"Å"),"λ / (2 sin θ), Bragg"],["Broadening β used",fmt(b/r,"° 2θ"),ins?"√(FWHM² − instrument²)":"no instrument correction"],["Microstrain (if all strain)",fmt(eps*100,"%"),"β / (4 tan θ), upper limit"]]);
+  const m=[];
+  if(D>100)m.push("Above about 100 nm the peak width is close to the instrument limit, so Scherrer only gives a lower bound. Large blade-coated grains (µm to mm) cannot be sized by XRD; use SEM or optical microscopy.");
+  if(!ins)m.push("No instrument correction: the true size is larger than shown. Measure a standard (Si, LaB₆) on the same setup.");
+  m.push("Scherrer gives the coherent crystalline domain size, not the grain size seen in SEM; one grain can hold several domains. Strain also broadens peaks, so compare several peaks or use a Williamson–Hall plot.");
+  note.textContent=m.join(" ");xlast={tt,fw,D,d,lam};
+ }
+ xs.addEventListener("change",xrd);["x-lam","x-2t","x-fw","x-in","x-k"].forEach(id=>document.getElementById(id).addEventListener("input",xrd));xrd();
+ document.getElementById("x-ask").onclick=()=>{if(!xlast)return;askWith("characterize",`XRD peak at ${xlast.tt} deg 2theta (lambda ${xlast.lam} A), FWHM ${xlast.fw} deg: Scherrer size ${fmt(xlast.D,"nm")}, d-spacing ${fmt(xlast.d,"A")}. Which phase and plane is this likely to be, and what does the width say about my film? Material and process: `)};
+
+ // ---- TFT mobility ----
+ let fdat=null,flast=null;
+ const fmsg=document.getElementById("f-msg"),fout=document.getElementById("f-out"),fnote=document.getElementById("f-note"),fplot=document.getElementById("f-plot");
+ function rd(txt){const r=[];for(const line of txt.split(/\r?\n/)){const f=line.trim().split(/[\s,;\t]+/).map(Number);if(f.length>=2&&isFinite(f[0])&&isFinite(f[1]))r.push([f[0],f[1]])}return r}
+ function lfit(p){const n=p.length;let sx=0,sy=0,sxx=0,sxy=0,syy=0;for(const [x,y] of p){sx+=x;sy+=y;sxx+=x*x;sxy+=x*y;syy+=y*y}const d=n*sxx-sx*sx;if(!d)return null;const m=(n*sxy-sx*sy)/d,b=(sy-m*sx)/n,r=(n*sxy-sx*sy)/Math.sqrt(d*(n*syy-sy*sy));return {m,b,r2:r*r}}
+ function tft(){
+  fout.innerHTML="";fnote.textContent="";if(!fdat){flast=null;return}
+  const W=num("f-w"),L=num("f-l"),er=num("f-er"),t=num("f-t"),ci0=num("f-ci"),vd=num("f-vd"),reg=document.getElementById("f-reg").value;
+  if([W,L].some(v=>!v||isNaN(v)||v<=0)||((!ci0||isNaN(ci0))&&([er,t].some(v=>!v||isNaN(v)||v<=0)))){fnote.textContent="Enter positive W, L and either εr with thickness or Ci.";return}
+  const Ci=ci0&&ci0>0?ci0*1e-9:er*8.854e-14/(t*1e-7); // F/cm2
+  // sort by VG, decide polarity from where |I| is larger
+  let pts=[...fdat].sort((a,b)=>a[0]-b[0]).map(([g,i])=>[g,Math.abs(i)]);
+  const ptype=pts[0][1]>pts[pts.length-1][1];const s=ptype?-1:1; // work in "on = positive" frame
+  let q=pts.map(([g,i])=>[s*g,i]).sort((a,b)=>a[0]-b[0]);
+  const imax=Math.max(...q.map(p=>p[1])),imin=Math.min(...q.filter(p=>p[1]>0).map(p=>p[1]));
+  const y=reg==="sat"?q.map(([g,i])=>[g,Math.sqrt(i)]):q;
+  const ymax=Math.max(...y.map(p=>p[1]));
+  let g1=num("f-g1"),g2=num("f-g2"),sel;
+  if(g1!=null&&g2!=null&&!isNaN(g1)&&!isNaN(g2)&&g1!==g2){const a=Math.min(s*g1,s*g2),b=Math.max(s*g1,s*g2);sel=y.filter(([g])=>g>=a&&g<=b)}
+  else sel=y.filter(([,v])=>v>=0.3*ymax&&v<=0.9*ymax);
+  const f=sel&&sel.length>=3?lfit(sel):null;
+  if(!f||f.m<=0){fmsg.textContent="Could not fit the on-state. Check the columns (V_G first, I_D second) or set the fit V_G range by hand.";return}
+  const Wc=W*1e-4,Lc=L*1e-4;let mu,vth;
+  if(reg==="sat"){mu=2*Lc/(Wc*Ci)*f.m*f.m;vth=-f.b/f.m}
+  else{if(!vd||isNaN(vd)||vd===0){fnote.textContent="Enter V_D for the linear regime.";return}mu=Lc/(Wc*Ci*Math.abs(vd))*f.m;vth=-f.b/f.m-Math.abs(vd)/2}
+  // subthreshold swing: steepest decade slope below the fit region
+  let ss=null;for(let i=1;i<q.length;i++){const [ga,ia]=q[i-1],[gb,ib]=q[i];if(ia>0&&ib>ia&&gb>ga&&ib<0.1*imax){const v=(gb-ga)/Math.log10(ib/ia);if(v>0&&(ss==null||v<ss))ss=v}}
+  const VTH=s*vth;
+  const list=[["Mobility μ",fmt(mu,"cm²/V·s"),reg==="sat"?"2L/(W·Ci) · (d√I_D/dV_G)²":"L/(W·Ci·V_D) · dI_D/dV_G"],["Threshold voltage V_th",fmt(VTH,"V"),reg==="sat"?"x-intercept of √I_D fit":"x-intercept − V_D/2"],["On/off ratio",fmt(imax/imin),"I_max / I_min"],["Gate capacitance Ci",fmt(Ci*1e9,"nF/cm²"),ci0?"as entered":"εr·ε₀ / thickness"]];
+  if(ss)list.push(["Subthreshold swing",fmt(ss*1000,"mV/dec"),"min dV_G / dlog I_D"]);
+  list.push(["Polarity",ptype?"p-type":"n-type","from which side the current rises"],["Fit quality R²",fmt(f.r2),`${sel.length} points`]);
+  cards(fout,list);
+  const m=[];
+  if(reg==="sat"&&vd&&Math.abs(vd)<Math.abs(VTH)+5)m.push("V_D looks small for saturation; check |V_D| ≥ |V_G − V_th| over the fit range, or use the linear regime.");
+  if(f.r2<0.98)m.push("The √I_D (or I_D) line is not straight over the fit range; mobility may depend on gate voltage (contact resistance or traps). Report the V_G range used.");
+  if(ss&&ss<0.06)m.push("SS below 60 mV/dec is below the room-temperature limit; check the data spacing or noise.");
+  m.push("Report W, L, Ci, V_D, regime, the fit range and scan direction (hysteresis). Contact resistance lowers the extracted mobility in short channels.");
+  fnote.textContent=m.join(" ");
+  draw(y,f,s,reg,sel);flast={mu,vth:VTH,onoff:imax/imin,ss,reg,ptype,W,L,Ci};
+ }
+ function draw(y,f,s,reg,sel){const W=560,H=320,m={l:58,r:14,t:14,b:40};
+  const x0=y[0][0],x1=y[y.length-1][0],y1=Math.max(...y.map(p=>p[1]))*1.08;
+  const X=v=>m.l+(v-x0)/(x1-x0)*(W-m.l-m.r),Y=v=>H-m.b-v/y1*(H-m.t-m.b);
+  let g=`<defs><clipPath id="fclip"><rect x="${m.l}" y="${m.t}" width="${W-m.l-m.r}" height="${H-m.t-m.b}"/></clipPath></defs><line x1="${m.l}" x2="${W-m.r}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--line)"/><line x1="${m.l}" x2="${m.l}" y1="${m.t}" y2="${H-m.b}" stroke="var(--line)"/>`;
+  g+=`<rect x="${X(sel[0][0])}" y="${m.t}" width="${Math.max(1,X(sel[sel.length-1][0])-X(sel[0][0]))}" height="${H-m.t-m.b}" fill="var(--accent-soft)"/>`;
+  g+=`<polyline clip-path="url(#fclip)" points="${y.map(p=>X(p[0]).toFixed(1)+","+Y(p[1]).toFixed(1)).join(" ")}" fill="none" stroke="var(--ink)" stroke-width="1.6"/>`;
+  const xa=Math.max(x0,-f.b/f.m),xb=Math.min(x1,(y1-f.b)/f.m);
+  g+=`<line clip-path="url(#fclip)" x1="${X(xa)}" y1="${Y(f.m*xa+f.b)}" x2="${X(xb)}" y2="${Y(f.m*xb+f.b)}" stroke="var(--accent)" stroke-width="2.4" stroke-dasharray="6 4"/>`;
+  for(let k=0;k<=4;k++){const v=x0+(x1-x0)*k/4;g+=`<text x="${X(v)}" y="${H-m.b+15}" text-anchor="middle" font-size="11" fill="var(--muted)">${(+(s*v).toPrecision(3))}</text>`}
+  g+=`<text x="${(W+m.l)/2}" y="${H-6}" text-anchor="middle" font-size="12" fill="var(--muted)">Gate voltage V_G (V)</text><text transform="translate(14 ${(H-m.b+m.t)/2}) rotate(-90)" text-anchor="middle" font-size="12" fill="var(--muted)">${reg==="sat"?"√|I_D| (A^½)":"|I_D| (A)"}</text>`;
+  fplot.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Transfer curve with linear fit used for mobility and threshold voltage">${g}</svg>`}
+ document.getElementById("f-file").onchange=async e=>{const fl=e.target.files[0];e.target.value="";if(!fl)return;
+  try{const r=rd(await fl.text());if(r.length<8){fmsg.textContent="Could not find at least 8 numeric rows with V_G and I_D.";return}
+   fdat=r;fmsg.textContent=`Read ${r.length} points from ${fl.name}. Shaded band = points used for the fit; dashed line = fit.`;tft()}
+  catch(err){fmsg.textContent="Could not read that file. Save it as plain CSV or TXT and try again."}};
+ document.getElementById("f-demo").onclick=()=>{const r=[],mu=10,vt=2,Ci=34.5e-9,W=0.1,L=0.005,ss=0.25,ioff=1e-12;
+  const a=ss*2/Math.LN10;for(let v=-20;v<=40;v+=0.5){const ve=a*Math.log(1+Math.exp((v-vt)/a));r.push([v,ioff+W/(2*L)*mu*Ci*ve*ve])}
+  fdat=r;["f-w","f-l","f-er","f-t","f-vd"].forEach((id,i)=>document.getElementById(id).value=[1000,50,3.9,100,40][i]);document.getElementById("f-ci").value="";document.getElementById("f-reg").value="sat";
+  fmsg.textContent="Example: simulated n-type oxide TFT with μ = 10 cm²/V·s and V_th = 2 V on 100 nm SiO₂. Upload your own file to replace it.";tft()};
+ ["f-w","f-l","f-er","f-t","f-ci","f-vd","f-g1","f-g2"].forEach(id=>document.getElementById(id).addEventListener("input",tft));document.getElementById("f-reg").addEventListener("change",tft);
+ document.getElementById("f-ask").onclick=()=>{if(!flast){fmsg.textContent="Upload a transfer curve or try the example first.";return}
+  askWith("characterize",`My ${flast.ptype?"p":"n"}-type TFT (W ${flast.W} um, L ${flast.L} um, Ci ${fmt(flast.Ci*1e9,"nF/cm2")}, ${flast.reg==="sat"?"saturation":"linear"} regime): mobility ${fmt(flast.mu,"cm2/Vs")}, Vth ${fmt(flast.vth,"V")}, on/off ${fmt(flast.onoff)}${flast.ss?`, SS ${fmt(flast.ss*1000,"mV/dec")}`:""}. Is this good for this material, and what should I improve first? Semiconductor, dielectric, contacts and process: `)};
+}
+
+{
+ const CHAT_URL="https://lab-mentor-chat.mehedi1989.workers.dev/";
+ const chat=document.getElementById("chat");
+ if(CHAT_URL&&!CHAT_URL.startsWith("__")){
+  chat.hidden=false;
+  const cq=document.getElementById("cq"),send=document.getElementById("csend"),cnew=document.getElementById("cnew"),clog=document.getElementById("clog"),cstat=document.getElementById("cstat");
+  let turns=[],busy=false,cmode="";
+  const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const inl=s=>esc(s).replace(/`([^`]+)`/g,"<code>$1</code>").replace(/\*\*([^*]+)\*\*/g,"<strong>$1</strong>").replace(/(^|[^*])\*([^*\n]+)\*/g,"$1<em>$2</em>");
+  function md(src){let h="",l=null;const c=()=>{if(l){h+=`</${l}>`;l=null}};for(const raw of src.split("\n")){const t=raw.trimEnd();let m;
+   if(m=t.match(/^#{1,6}\s+(.*)/)){c();h+=`<h4>${inl(m[1])}</h4>`}else if(m=t.match(/^\s*[-*•]\s+(.*)/)){if(l!=="ul"){c();h+="<ul>";l="ul"}h+=`<li>${inl(m[1])}</li>`}
+   else if(m=t.match(/^\s*\d+[.)]\s+(.*)/)){if(l!=="ol"){c();h+="<ol>";l="ol"}h+=`<li>${inl(m[1])}</li>`}else if(!t.trim())c();else{c();h+=`<p>${inl(t)}</p>`}}c();return h}
+  function add(role,html,txt){const d=document.createElement("div");d.className="msg "+role;if(role==="user")d.textContent=txt;else d.innerHTML='<div class="who">Mentor</div>'+html;clog.append(d);return d}
+  async function ask(){
+   const text=cq.value.trim();if(!text||busy)return;
+   if(!navigator.onLine){cstat.textContent="You're offline. The calculators and library below still work.";return}
+   busy=true;send.disabled=true;cstat.textContent="Thinking…";
+   add("user","",text);cq.value="";turns.push({role:"user",content:text});while(turns.length>8)turns.splice(0,2);
+   const used=pick(text+" "+(turns.length>1?turns[turns.length-2].content.slice(0,300):""),4);
+   const bot=add("bot",'<p class="note">Thinking…</p>');bot.scrollIntoView({behavior:"smooth",block:"nearest"});
+   try{
+    const r=await fetch(CHAT_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({messages:turns,mode:cmode,library:used.map(p=>p.text)})});
+    const j=await r.json().catch(()=>({}));
+    if(!r.ok||!j.answer){bot.innerHTML='<div class="who">Mentor</div><p>'+esc(j.message||"The mentor could not answer right now. Please try again in a minute.")+'</p>';turns.pop();cstat.textContent="";}
+    else{turns.push({role:"assistant",content:j.answer});bot.innerHTML='<div class="who">Mentor</div>'+md(j.answer)+(used.length?'<p class="note">Library entries consulted: '+esc(used.map(shortCite).join("; "))+'</p>':"");cstat.textContent=""}
+   }catch(e){bot.innerHTML='<div class="who">Mentor</div><p>Connection problem. Check your internet and try again.</p>';turns.pop();cstat.textContent=""}
+   busy=false;send.disabled=false;cmode="";
+  }
+  send.onclick=ask;cq.addEventListener("keydown",e=>{if(e.key==="Enter"&&(e.metaKey||e.ctrlKey)){e.preventDefault();ask()}});
+  cnew.onclick=()=>{turns=[];clog.innerHTML="";cstat.textContent="New topic started."};
+  // calculators' "Ask the mentor" buttons now fill this box
+  askWith=(m,txt)=>{cmode=m;cq.value=txt;cq.focus();chat.scrollIntoView({behavior:"smooth",block:"start"});cstat.textContent="Add your details at the end, then press Ask."};
+  // the Claude button becomes the advanced option
+  askai.textContent="Advanced mentor (Claude)";
+  const upd=()=>{nettxt.textContent=navigator.onLine?"Reads graphs and gives deeper answers. Needs a free Claude login.":"You're offline. Everything on this page still works; the mentors need internet."};
+  addEventListener("online",upd);addEventListener("offline",upd);upd();
+ }
+}
+
 if("serviceWorker" in navigator&&location.protocol!=="file:")addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
 </script>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="e9f04f16-5ae0-47c5-9e16-04b415e6b346"></script>

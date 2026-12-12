@@ -272,3 +272,20 @@ main .phead + .band{padding-top:clamp(24px,3.5vw,44px)}
 .foot .fsoc .sic{gap:8px}.foot .fsoc .sic a{width:36px;height:36px;background:var(--navy);color:#fff}.foot .fsoc svg{width:18px;height:18px}
 .contact.hsoc .wrap{display:flex;flex-direction:column;align-items:center;gap:20px;text-align:center}.contact.hsoc h2{margin:0}
 .hsoc .sic{justify-content:center;gap:16px}.hsoc .sic a{width:56px;height:56px}.hsoc svg{width:28px;height:28px}
+/* citations-per-year chart in the Publications header */
+.phwrap{display:flex;align-items:flex-end;justify-content:space-between;gap:28px 40px}
+.cchart{margin:0;flex:0 1 380px;min-width:0;padding:12px 14px 10px;border:1px solid rgba(255,255,255,.12);border-radius:14px;background:rgba(8,16,30,.35)}
+.cchart figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:10px}
+.cct{font-weight:600;font-size:14.5px;color:#fff}
+.ccs{font:500 11.5px "IBM Plex Mono",monospace;color:#9fb0c7;white-space:nowrap}
+.cplot{position:relative;height:120px;padding-right:26px}
+.cgrid{position:absolute;inset:0 0 18px 0;pointer-events:none}
+.cgl{position:absolute;left:0;right:0;border-top:1px solid rgba(255,255,255,.09)}
+.cgl i{position:absolute;right:0;top:-8px;font:500 10.5px "IBM Plex Mono",monospace;font-style:normal;color:#7f90a8}
+.ccols{position:absolute;inset:0 26px 0 0;display:flex;align-items:flex-end;gap:4px}
+.ccol{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding-bottom:18px;position:relative}
+.cbar{width:100%;max-width:18px;background:linear-gradient(180deg,#f0c25e,var(--gold));border-radius:3px 3px 0 0;min-height:1px;position:relative}
+.cbar b{display:none;position:absolute;bottom:calc(100% + 3px);left:50%;transform:translateX(-50%);font:600 11px "IBM Plex Mono",monospace;color:#fff;background:var(--navy2);padding:1px 5px;border-radius:4px;white-space:nowrap}
+.ccol:hover .cbar b,.ccol:focus-within .cbar b{display:block}.ccol:hover .cbar{background:#f7d58a}
+.cyr{position:absolute;bottom:0;font:500 10.5px "IBM Plex Mono",monospace;color:#9fb0c7}
+@media(max-width:760px){.phwrap{flex-direction:column;align-items:stretch}.cchart{flex:none;width:100%}.cplot{height:96px}}

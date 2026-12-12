@@ -48,6 +48,7 @@ h2{font-size:clamp(26px,3.6vw,36px);line-height:1.1;margin:0 0 8px;text-wrap:bal
 .role{color:#e6ecf4;font-size:clamp(17px,2vw,21px);font-weight:500;margin:-6px 0 14px}
 .kicker{color:var(--gold);font-weight:600;font-size:15px;margin:0 0 14px}
 .hero h1{font-size:clamp(36px,6vw,58px);line-height:1.03;margin:0 0 18px;text-wrap:balance;letter-spacing:-.01em}
+.hero h1 .ttl{font-size:.48em;font-weight:400;letter-spacing:0;opacity:.85}
 .hero p.sub{font-size:clamp(17px,2vw,20px);color:#c9d4e3;margin:0 0 26px;max-width:60ch}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
 .facts{display:flex;flex-wrap:wrap;gap:22px;margin-top:30px;color:#c9d4e3;font-size:14px}

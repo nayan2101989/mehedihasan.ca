@@ -1,5 +1,4 @@
 /* Shared script for every page of mehedihasan.ca */
-fetch('https://mehedihasan.goatcounter.com/counter/TOTAL.json').then(function(r){return r.ok?r.json():null}).then(function(d){if(d&&d.count){document.getElementById('visits-n').textContent=d.count;document.getElementById('visits').hidden=false}}).catch(function(){});
 {
  // grouped menu: click or tap to open, one at a time
  const dds=[...document.querySelectorAll('.nav .dd')];
@@ -52,6 +51,7 @@ fetch('https://mehedihasan.goatcounter.com/counter/TOTAL.json').then(function(r)
  const load=()=>{if(window.__mhEdit)return window.__mhEdit.open();const s=document.createElement('script');s.src='/assets/edit.js?v=1';document.body.appendChild(s)};
  if(ok){document.querySelectorAll('[data-edit-w]').forEach(w=>w.hidden=false);
   document.querySelectorAll('a[data-edit]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();load()}));
-  if(location.hash==='#edit')load()}}
+  if(location.hash==='#edit')load();
+  addEventListener('hashchange',()=>{if(location.hash==='#edit')load()})}}
 /* WhatsApp: number assembled only on tap, so it is not in the page source */
 document.addEventListener('click',e=>{const a=e.target.closest('a[data-wa]');if(!a)return;e.preventDefault();const n=['1','902','402','9578'].join('');window.open('https://wa.me/'+n,'_blank','noopener')});

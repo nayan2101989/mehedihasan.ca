@@ -3,4 +3,5 @@
  const load=()=>{if(window.__mhEdit)return window.__mhEdit.open();const s=document.createElement('script');s.src='/assets/edit.js?v=1';document.body.appendChild(s)};
  if(ok){document.querySelectorAll('[data-edit-w]').forEach(w=>w.hidden=false);
   document.querySelectorAll('a[data-edit]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();load()}));
-  if(location.hash==='#edit')load()}}
+  if(location.hash==='#edit')load();
+  addEventListener('hashchange',()=>{if(location.hash==='#edit')load()})}}

@@ -272,3 +272,29 @@ main .phead + .band{padding-top:clamp(24px,3.5vw,44px)}
 .foot .fsoc .sic{gap:8px}.foot .fsoc .sic a{width:36px;height:36px;background:var(--navy);color:#fff}.foot .fsoc svg{width:18px;height:18px}
 .contact.hsoc .wrap{display:flex;flex-direction:column;align-items:center;gap:20px;text-align:center}.contact.hsoc h2{margin:0}
 .hsoc .sic{justify-content:center;gap:16px}.hsoc .sic a{width:56px;height:56px}.hsoc svg{width:28px;height:28px}
+/* 2026-12 recruiter layout: flat menu, section headings, value cards, case studies */
+.nav>a[aria-current=page]:not(.ncta){color:#fff;box-shadow:inset 0 -2px 0 var(--gold);border-radius:0}
+.nav>a:not(.ncta):hover{color:#fff}
+@media(max-width:900px){.nav .nl{display:none}}
+@media(max-width:760px){.nav{overflow-x:auto;scrollbar-width:none;justify-content:space-between}.nav::-webkit-scrollbar{display:none}.nav>a{flex:none}}
+@media(max-width:420px){.nav>a{padding:0 6px;font-size:14px}}
+.sech{max-width:1180px;margin:0 auto 18px}
+.vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.vcard{padding:22px;border-radius:16px;border:1px solid var(--line);background:var(--panel)}
+.vcard h3{margin:0 0 6px;font-size:19px}
+.vcard p{margin:0 0 10px;color:var(--muted);font-size:15.5px}
+.vcard ul{margin:0;padding-left:18px;font-size:15px}
+.vcard li{margin:3px 0}
+.csmini{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.cslist{display:grid;gap:20px}
+.cs{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:8px 28px;padding:clamp(20px,3vw,30px);border-radius:18px;border:1px solid var(--line);background:var(--panel);scroll-margin-top:80px}
+.cs .g{font-size:13px;font-weight:600;color:var(--teal)}
+.cs h2{font-size:clamp(21px,2.4vw,26px);margin:4px 0 0}
+.csfig{grid-row:span 2;align-self:start;padding:16px;border-radius:14px;background:var(--navy);color:#c9d4e3;font-size:14px}
+.csfig b{display:block;color:var(--gold);font:600 30px/1.1 "IBM Plex Mono",monospace;margin-bottom:4px}
+.cs dl{margin:6px 0 0;display:grid;grid-template-columns:110px minmax(0,1fr);gap:10px 18px}
+.cs dt{font-weight:700;color:var(--gold-ink);font-size:14px;text-transform:uppercase;letter-spacing:.04em;padding-top:2px}
+.cs dd{margin:0;max-width:70ch}
+@media(max-width:900px){.vgrid{grid-template-columns:1fr}.csmini{grid-template-columns:repeat(2,minmax(0,1fr))}.cs{grid-template-columns:1fr}.csfig{grid-row:auto}}
+@media(max-width:560px){.csmini{grid-template-columns:1fr}.cs dl{grid-template-columns:1fr;gap:2px}.cs dd{margin-bottom:10px}}
+@media(max-width:760px){.top .wrap{position:relative;min-height:0}.brand{line-height:46px}.nav>a.ncta{position:absolute;top:6px;right:max(5vw,16px);min-height:40px;padding:0 14px}.nav{overflow:visible}}

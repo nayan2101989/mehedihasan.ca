@@ -63,17 +63,19 @@
     </dl>
    </article>
    <article class="cs" id="cs-tft">
-    <div class="cshd"><span class="g">Device design · self-directed, in progress</span><h2>Hybrid perovskite TFT test wafer</h2></div>
+    <div class="cshd"><span class="g">Device design · self-directed · Phase 2 complete</span><h2>Hybrid perovskite TFT test wafer</h2></div>
     <div class="csfig"><b>184</b>transistors on 46 dies, DRC clean</div>
     <dl>
      <dt>Problem</dt><dd>Testing a new thin-film transistor process needs a full mask set, test structures and fixtures before the first wafer is made.</dd>
-     <dt>What I did</dt><dd>Designed a two-mask layout for a 100 mm wafer (gate photomask and source/drain shadow mask): 46 dies of 19 × 5 mm with TFTs at L = 50, 100 and 200 µm, alignment marks and four process-control test sites, exported to GDSII in KLayout. Then modelled a 50 µm stainless-steel shadow mask, a wafer holder and an encapsulated die package in Onshape, with a five-sheet drawing set.</dd>
-     <dt>Result</dt><dd>A DRC-clean mask set and a complete mechanical design, ready for simulation: mask sag, thermal expansion and package stress in ANSYS, then TCAD, DOE, yield and reliability.</dd>
+     <dt>What I did</dt><dd><b>Phase 1, mask design:</b> a two-mask layout for a 100 mm wafer (gate photomask and source/drain shadow mask): 46 dies of 19 × 5 mm with TFTs at L = 50, 100 and 200 µm, alignment marks and four process-control test sites, exported to GDSII in KLayout. <b>Phase 2, mechanical design:</b> a 50 µm stainless-steel shadow mask, a wafer holder and an encapsulated die package modelled in Onshape, with a five-sheet drawing set.</dd>
+     <dt>Result</dt><dd>A DRC-clean mask set and a complete mechanical design, ready for Phase 3, simulation: mask sag, thermal expansion and package stress in ANSYS, then TCAD, DOE, yield and reliability.</dd>
     </dl>
+    <h3 class="csh">Phase 2: mechanical design, completed December 2026</h3>
     <div class="csimg">
-     <figure><a class="zoomable" href="/assets/tft-holder-exploded.png" aria-label="Enlarge: Wafer holder: base plate (1), clamp frame (2), wafer (3), shadow mask (4)"><img src="/assets/tft-holder-exploded.png" width="1200" height="1000" loading="lazy" alt="Exploded view of the wafer holder: base plate (1), clamp frame (2), 100 mm silicon wafer (3) and shadow mask (4)"></a><figcaption>Wafer holder: base plate (1), clamp frame (2), wafer (3), shadow mask (4)</figcaption></figure>
-     <figure><a class="zoomable" href="/assets/tft-shadow-mask.png" aria-label="Enlarge: Shadow mask, 50 µm steel foil (mm)"><img src="/assets/tft-shadow-mask.png" width="1200" height="1000" loading="lazy" alt="Shadow mask drawing, 120 by 120 mm, with the source/drain openings, two pin holes 112 mm apart and alignment crosses 80 mm apart"></a><figcaption>Shadow mask, 50 µm steel foil (mm)</figcaption></figure>
-     <figure><a class="zoomable" href="/assets/tft-package-sealed.png" aria-label="Enlarge: Sealed die package with a clear glass lid, and top view without the lid (mm)"><img src="/assets/tft-package-sealed.png" width="1200" height="1000" loading="lazy" alt="Die package: 3D model of the wire-bonded die on its carrier board, inside an epoxy dam ring under a clear glass lid, and a top-view drawing without the lid"></a><figcaption>Sealed die package with a clear glass lid, and top view without the lid (mm)</figcaption></figure>
+     <figure><a class="zoomable" href="/assets/tft-frame-holder.png" aria-label="Enlarge: Wafer holder"><img src="/assets/tft-frame-holder.png" width="1080" height="1350" loading="lazy" alt="Wafer holder, exploded view: base plate, clamp frame, 100 mm silicon wafer and 50 µm steel foil shadow mask"></a><figcaption>Wafer holder</figcaption></figure>
+     <figure><a class="zoomable" href="/assets/tft-frame-mask.png" aria-label="Enlarge: Shadow mask"><img src="/assets/tft-frame-mask.png" width="1080" height="1350" loading="lazy" alt="Shadow mask drawing, 120 by 120 mm, 50 µm steel foil, with a detail of two openings separated by a 50 µm gap"></a><figcaption>Shadow mask</figcaption></figure>
+     <figure><a class="zoomable" href="/assets/tft-frame-package.png" aria-label="Enlarge: Sealed die package"><img src="/assets/tft-frame-package.png" width="1080" height="1350" loading="lazy" alt="Sealed die package: 3D model with epoxy dam ring and clear glass lid over the wire-bonded die, and a dimensioned top view without the lid"></a><figcaption>Sealed die package</figcaption></figure>
+     <figure><a class="zoomable" href="/assets/tft-frame-plates.png" aria-label="Enlarge: Base plate and clamp frame"><img src="/assets/tft-frame-plates.png" width="1080" height="1350" loading="lazy" alt="Dimensioned drawings of the base plate with wafer pocket and the clamp frame with a 104 mm window"></a><figcaption>Base plate and clamp frame</figcaption></figure>
     </div>
    </article>
    <article class="cs" id="cs-mentor">
@@ -98,7 +100,7 @@
     <div class="body">
      <span class="status s-dev">In progress</span>
      <h3>TFT Test Wafer: hybrid perovskite thin-film transistor</h3>
-     <p>Self-directed design, simulation and optimization project on a 100 mm wafer. <b>Done:</b> two-mask layout (gate photomask, source/drain shadow mask) with 46 dies of 19 × 5 mm (184 TFTs at L = 50, 100 and 200 µm), alignment marks and four process-control test sites, exported to GDSII and DRC clean; then the mechanical design in Onshape (Dec 2026): a 50 µm stainless-steel shadow mask, a wafer-holder assembly, a package model (carrier board, wire bonds, Parylene C coat, epoxy dam and glass lid) and five engineering drawings. <b>Next:</b> mask and package simulation (ANSYS), carrier board design (KiCad), optical modelling of hybrid stacks (Python), TCAD comparing perovskite with industry and III-V channel materials (nanoHUB, DEVSIM), DOE, yield and reliability.</p>
+     <p>Self-directed design, simulation and optimization project on a 100 mm wafer. <b>Phase 1, done:</b> two-mask layout (gate photomask, source/drain shadow mask) with 46 dies of 19 × 5 mm (184 TFTs at L = 50, 100 and 200 µm), alignment marks and four process-control test sites, exported to GDSII and DRC clean. <b>Phase 2, done:</b> mechanical design in Onshape (Dec 2026): a 50 µm stainless-steel shadow mask, a wafer-holder assembly, a package model (carrier board, wire bonds, Parylene C coat, epoxy dam and glass lid) and five engineering drawings. <b>Next, from Phase 3:</b> mask and package simulation (ANSYS), carrier board design (KiCad), optical modelling of hybrid stacks (Python), TCAD comparing perovskite with industry and III-V channel materials (nanoHUB, DEVSIM), DOE, yield and reliability.</p>
      <div class="tags"><span>AutoCAD</span><span>KLayout (GDSII)</span><span>Onshape</span><span>ANSYS (next)</span><span>KiCad (next)</span><span>TCAD (next)</span><span>Python (next)</span></div>
     </div>
    </article>

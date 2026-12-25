@@ -298,3 +298,5 @@ main .phead + .band{padding-top:clamp(24px,3.5vw,44px)}
 @media(max-width:900px){.vgrid{grid-template-columns:1fr}.csmini{grid-template-columns:repeat(2,minmax(0,1fr))}.cs{grid-template-columns:1fr}.csfig{grid-row:auto}}
 @media(max-width:560px){.csmini{grid-template-columns:1fr}.cs dl{grid-template-columns:1fr;gap:2px}.cs dd{margin-bottom:10px}}
 @media(max-width:760px){.top .wrap{position:relative;min-height:0}.brand{line-height:46px}.nav>a.ncta{position:absolute;top:6px;right:max(5vw,16px);min-height:40px;padding:0 14px}.nav{overflow:visible}}
+.csimg{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:12px}.csimg figure{margin:0}.csimg img{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--line);border-radius:12px}.csimg a:focus-visible img{outline:3px solid var(--gold);outline-offset:2px}.csimg figcaption{font-size:14px;color:var(--muted);margin-top:6px}
+@media(max-width:560px){.csimg{grid-template-columns:1fr}}

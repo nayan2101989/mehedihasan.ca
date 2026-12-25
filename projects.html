@@ -63,13 +63,20 @@
     </dl>
    </article>
    <article class="cs" id="cs-tft">
-    <div class="cshd"><span class="g">Device design · self-directed · Phase 2 complete</span><h2>Hybrid perovskite TFT test wafer</h2></div>
+    <div class="cshd"><span class="g">Device design · self-directed · Phases 1 and 2 complete</span><h2>Hybrid perovskite TFT test wafer</h2></div>
     <div class="csfig"><b>184</b>transistors on 46 dies, DRC clean</div>
     <dl>
      <dt>Problem</dt><dd>Testing a new thin-film transistor process needs a full mask set, test structures and fixtures before the first wafer is made.</dd>
      <dt>What I did</dt><dd><b>Phase 1, mask design:</b> a two-mask layout for a 100 mm wafer (gate photomask and source/drain shadow mask): 46 dies of 19 × 5 mm with TFTs at L = 50, 100 and 200 µm, alignment marks and four process-control test sites, exported to GDSII in KLayout. <b>Phase 2, mechanical design:</b> a 50 µm stainless-steel shadow mask, a wafer holder and an encapsulated die package modelled in Onshape, with a five-sheet drawing set.</dd>
      <dt>Result</dt><dd>A DRC-clean mask set and a complete mechanical design, ready for Phase 3, simulation: mask sag, thermal expansion and package stress in ANSYS, then TCAD, DOE, yield and reliability.</dd>
     </dl>
+    <h3 class="csh">Phase 1: mask design, completed November 2026</h3>
+    <div class="csimg">
+     <figure><a class="zoomable" href="/assets/tft-p1-wafer-map.png" aria-label="Enlarge: Wafer map"><img src="/assets/tft-p1-wafer-map.png" width="1080" height="1350" loading="lazy" alt="Wafer map of the 100 mm wafer with both masks overlaid: 46 dies, 184 transistors and four process-control test sites"></a><figcaption>Wafer map</figcaption></figure>
+     <figure><a class="zoomable" href="/assets/tft-p1-mask-set.png" aria-label="Enlarge: Two-mask set"><img src="/assets/tft-p1-mask-set.png" width="1080" height="1350" loading="lazy" alt="The two masks: gate photomask and source/drain shadow mask"></a><figcaption>Two-mask set</figcaption></figure>
+     <figure><a class="zoomable" href="/assets/tft-p1-transistors.png" aria-label="Enlarge: Four transistors per die"><img src="/assets/tft-p1-transistors.png" width="1080" height="1350" loading="lazy" alt="The four transistors on each die: channels of 50, 100 and 200 µm, and a rotated 50 µm device"></a><figcaption>Four transistors per die</figcaption></figure>
+     <figure><a class="zoomable" href="/assets/tft-p1-test-site.png" aria-label="Enlarge: Process-control test site"><img src="/assets/tft-p1-test-site.png" width="1080" height="1350" loading="lazy" alt="Process-control test site with TLM ladder, van der Pauw cross, MIM capacitor, box-in-box overlay mark and line-width bars"></a><figcaption>Process-control test site</figcaption></figure>
+    </div>
     <h3 class="csh">Phase 2: mechanical design, completed December 2026</h3>
     <div class="csimg">
      <figure><a class="zoomable" href="/assets/tft-frame-holder.png" aria-label="Enlarge: Wafer holder"><img src="/assets/tft-frame-holder.png" width="1080" height="1350" loading="lazy" alt="Wafer holder, exploded view: base plate, clamp frame, 100 mm silicon wafer and 50 µm steel foil shadow mask"></a><figcaption>Wafer holder</figcaption></figure>

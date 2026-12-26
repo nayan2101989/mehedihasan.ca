@@ -301,3 +301,5 @@ main .phead + .band{padding-top:clamp(24px,3.5vw,44px)}
 .csimg{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:12px}.csimg figure{margin:0}.csimg img{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--line);border-radius:12px}.csimg a:focus-visible img{outline:3px solid var(--gold);outline-offset:2px}.csimg figcaption{font-size:14px;color:var(--muted);margin-top:6px}
 @media(max-width:700px){.csimg{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .csh{grid-column:1/-1;font-size:18px;margin:16px 0 0}
+.csov{grid-column:1/-1;margin:12px 0 0}.csov a{display:block;max-width:900px}.csov .ovp{display:none}.csov img{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--line);border-radius:12px}.csov a:focus-visible img{outline:3px solid var(--gold);outline-offset:2px}.csov figcaption{font-size:14px;color:var(--muted);margin-top:6px}
+@media(max-width:700px){.csov .ovw{display:none}.csov .ovp{display:block}}
